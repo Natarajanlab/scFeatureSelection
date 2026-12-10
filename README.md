@@ -1,359 +1,202 @@
-# scFeatureSelection: systematic evaluation of feature selection strategies reveals transcriptomic redundancy in single-cell RNA sequencing
-Bhavesh Neekhra, Shreyansh Priyadarshi and Kedar Natarajan
+# scFeatureSelection
 
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-3.9%2B-blue)](https://www.python.org/)
-[![R](https://img.shields.io/badge/R-4.0%2B-276DC3)](https://www.r-project.org/)
+Code, results and figures for the study of gene-level redundancy in single-cell
+cell-type classification. Four gene classes are compared: highly variable genes
+(HVGs, top 1,000), non-HVGs, housekeeping genes and cluster markers (top 20 per
+cell type). The main metric is macro PR-AUC.
 
-> **Code accompanying manuscript ** 
+## Contents
 
----
-
-## Overview
-
-Single-cell RNA-seq (scRNA-seq) datasets routinely contain thousands of genes, yet only a small subset carry information useful for cell-type classification. This repository provides a comprehensive benchmarking framework that systematically evaluates the classification utility of several biologically motivated and data-driven gene-selection strategies across multiple real and synthetic scRNA-seq datasets.
-
-**Gene subsets evaluated:**
-
-| Strategy | Description |
+| Folder | Content |
 |---|---|
-| **All features** | Full gene matrix — upper-bound reference |
-| **HVGs** | Highly variable genes (pre-computed with Scanpy/Seurat) |
-| **Non-HVGs** | Complement of the HVG set |
-| **Housekeeping genes** | Constitutively expressed genes (Eisenberg & Levanon list) |
-| **Union-Cluster genes** | Union of top marker genes per cluster (CellTypist / Leiden) |
-| **Random subsets** | Randomly sampled gene subsets of varying size (null baseline) |
+| `code/` | all analysis and plotting scripts |
+| `code/preprocessing/` | notebooks and R scripts that build the processed data |
+| `inputs/` | random gene subsets and gene lists of DUBStepR, mixHVG and triku |
+| `results/` | outputs of the analysis scripts (CSV) |
+| `tables/` | summary tables built from `results/` |
+| `figures/` | figures (PDF and PNG) |
 
-**Metrics:** Accuracy, balanced accuracy, F1 (macro), precision, recall, ROC-AUC, PR-AUC, MCC.
-
----
-
-## Datasets
-
-The framework has been validated on the following datasets (data must be obtained independently — see [Data Availability](#data-availability)):
-
-| Dataset | Type | Approx. cells | Source |
-|---|---|---|---|
-| Synthetic scRNA-seq simulated data | Synthetic | Variable | [Dibaeinia & Sinha, 2020](https://doi.org/10.1016/j.cels.2020.08.003) |
-| Tian 2019 (`sc_10x`, `sc_celseq2`, `sc_dropseq`) | Real | ~3,000 | [Tian et al., 2019](https://doi.org/10.1038/s41592-019-0425-8) |
-| Wu 2021 | Real | ~24,000 | [Wu et al., 2021](https://doi.org/10.1038/s41588-021-00911-1) |
-| Qian 2020 | Real | ~52,000 | [Qian et al., 2020](https://doi.org/10.1016/j.celrep.2020.108161) |
-| PBMC 3k (10x Genomics) | Real | ~2,700 | [10x Genomics](https://www.10xgenomics.com/resources/datasets) |
-| PBMC 10k (10x Genomics) | Real | ~10,000 | [10x Genomics](https://www.10xgenomics.com/resources/datasets) |
-
----
-
-## Repository Layout
-
-All files reside in the repository root.
-
-```
-scFeatureSelection/
-│
-├── runner_scRNA_Seq.py        # Main entry point — orchestrates all experiments
-├── fs_utils.py                # Core library: config, model zoo, FS methods, eval & plotting
-├── make_geneset_figures.py    # Standalone figure-generation script (gene-set performance plots)
-│
-├── config.yaml                # Experiment configuration (edit this to run experiments)
-├── gene_metadata.parquet      # ENSEMBL ↔ HUGO symbol lookup table (read on every run)
-├── requirements.txt           # Python dependencies
-│
-├── run_benchmark_tmux.sh      # Runs runner_scRNA_Seq.py in a detachable tmux session
-│
-├── select_pure_pbmc.R         # R: curates pure cell populations from Zheng 68k PBMC data
-├── zheng_filter.R             # R: filters and subsamples the Zheng 68k PBMC matrix
-├── util.R                     # R: shared utilities (normalisation, clustering, plotting)
-│
-├── Wu_Qian_prep.ipynb         # Notebook: preprocessing for Wu 2021 / Qian 2020
-├── pbmc3k_prep.ipynb          # Notebook: preprocessing for PBMC 3k
-├── pbmc10k_prep.ipynb         # Notebook: preprocessing for PBMC 10k
-├── tian_prep.ipynb            # Notebook: preprocessing for Tian 2019
-├── synthetic_data_prep.ipynb  # Notebook: SERGIO simulation loading & preprocessing
-├── synthetic_data_generation.ipynb  # Notebook: SERGIO simulation parameter sweeps
-├── make_diff_plot.ipynb       # Notebook: differential analysis plots
-│
-├── LICENSE                    # Apache 2.0
-└── .gitignore
-```
-
-> **Data** lives **outside** the repository root, one level up:
-> ```
-> ../Data/
-> ├── Sergio/
-> │   ├── <dataset>.csv
-> │   └── meta_<dataset>.csv       # required for any dataset with 'sergio' in its name
-> ├── pbmc10k_after_clustering/
-> │   ├── HVG1000_genes.csv
-> │   └── pbmc10k_celltypist_top20_genes.csv
-> ├── Housekeeping_GenesHuman.csv
-> └── ...                          # other datasets (parquet / CSV)
-> ```
-
----
-
-## Installation
-
-### Python environment
+## 1. Install
 
 ```bash
-python -m venv fs_env
-source fs_env/bin/activate          # Windows: fs_env\Scripts\activate
+git clone https://github.com/Natarajanlab/scFeatureSelection.git
+cd scFeatureSelection
+python3 -m venv fs_env && source fs_env/bin/activate
 pip install -r requirements.txt
 ```
 
-**Core Python dependencies:**
+Python 3.13 was used. All commands below are run from the repository root.
 
-| Package | Version |
-|---|---|
-| `numpy` | 1.26.4 |
-| `pandas` | 2.2.0 |
-| `scikit-learn` | 1.5.2 |
-| `xgboost` | 2.0.1 |
-| `matplotlib` | 3.8.0 |
-| `seaborn` | 0.13.2 |
-| `PyYAML` | 6.0.2 |
-| `pyarrow` | 15.0.0 |
-| `tqdm` | 4.66.1 |
+## 2. Redraw the figures and tables (no data needed)
 
-**Optional (feature selection methods):**
-```bash
-pip install boruta skrebate pyHSICLasso
-```
-If not installed, the respective methods are silently skipped.
-
-### R environment (for PBMC / Zheng preprocessing only)
-
-```r
-install.packages(c("Seurat", "Matrix", "ggplot2", "Rtsne", "svd",
-                   "dplyr", "data.table", "pheatmap"))
-BiocManager::install("anndata")
-```
-
-### tmux (for background runs)
+These read only `results/` and take a few minutes.
 
 ```bash
-sudo apt install tmux   # Ubuntu/Debian
-brew install tmux       # macOS
+python code/make_manuscript_figures.py                    # retention across classifiers, matched gene numbers
+for f in counts confounds selectors donors annotation cross foldsafe; do
+    python code/plot_all_datasets.py --figure $f --model RF
+done
+python code/plot_sergio.py
+python code/plot_celltypist_labels.py
+python code/plot_cross_protocol.py
+python code/plot_wu_generalisation.py
+python code/plot_strata.py
+python code/build_tables.py --out-dir tables              # Table S8 and four supporting tables
+python code/build_retention_matrix.py --gene-class non_hvgs --pct 10
 ```
 
----
+### File names
 
-## Quick Start
+Files in `figures/` and `tables/` carry the manuscript number. Files starting
+with `extra_` are supporting analyses that are not a numbered item of the
+manuscript. `_RF` and `_Ridge` give the classifier; the manuscript panels use RF.
 
-### 1. Place datasets
-
-Ensure all required data files exist at the paths specified in `config.yaml` (paths default to `../Data/`).
-
-### 2. Configure the experiment
-
-Edit `config.yaml` — the primary fields to set:
-
-```yaml
-dataset:   50_60_gene_high_var_sergio_genes_31_onwards   # dataset name
-filepath:  ../Data/Sergio/50_60_gene_high_var_sergio_genes_31_onwards.csv
-target:    type         # label column
-model_name: RF          # classifier 
-num_runs:  20           # repetitions per subset size
-random_state: 42
-```
-
-### 3. Validate required files
-
-`runner_scRNA_Seq.py` checks all four required file paths at startup and exits immediately with a clear `FileNotFoundError` if any is missing:
-
-- `filepath` (dataset)
-- `hvg_file_path`
-- `hk_genes_file_path`
-- `union_cluster_genes_file_path`
-
-### 4. Run
-
-**Option A — tmux (recommended for long runs):**
-```bash
-chmod +x run_benchmark_tmux.sh   # first time only
-./run_benchmark_tmux.sh <session_name>
-```
-
-**Option B — direct:**
-```bash
-source fs_env/bin/activate
-python runner_scRNA_Seq.py
-```
-
-**Monitor / manage a tmux run:**
-```bash
-tmux attach -t <session_name>          # reattach
-tail -f logs/<session_name>_output.log  # tail log without attaching
-tmux kill-session -t <session_name>    # stop run
-```
-
----
-
-## Configuration Reference
-
-`config.yaml` controls every aspect of an experiment. **Only one** gene-subset flag (`use_only_*` / `use_union_of_cluster_genes` / `use_uc_plus`) may be set to `1` at a time; leaving all at `0` uses every gene.
-
-### Dataset
-
-| Key | Type | Description |
+| File | Manuscript item | Script |
 |---|---|---|
-| `dataset` | `str` | Dataset identifier (used for output naming) |
-| `filepath` | `str` | Path to the main dataset file |
-| `target` | `str` | Name of the label column (e.g. `'type'`) |
-| `train_test_sep` | `0/1` | `1` = evaluate on a separate held-out set defined by `test_dataset` / `test_filepath`; `0` = internal split / cross-validation |
-| `test_dataset`, `test_filepath` | `str` | Only required when `train_test_sep: 1` |
-| `hvg_file_path` | `str` | CSV of pre-computed HVG gene names |
-| `hk_genes_file_path` | `str` | CSV of housekeeping gene names |
-| `union_cluster_genes_file_path` | `str` | CSV of union-of-cluster marker genes |
+| `Fig3B-C_cross_cohort_annotation` | Fig. 3B, C | `plot_all_datasets.py --figure cross` |
+| `Fig3D-E_retention_non_hvgs` | Fig. 3D, E | `make_manuscript_figures.py` |
+| `Fig3F_selectors_vs_random_RF` | Fig. 3F | `plot_all_datasets.py --figure selectors` |
+| `Fig4A_matched_gene_numbers_RF` | Fig. 4A | `plot_all_datasets.py --figure counts` |
+| `Fig4B_abundance_matched_controls_RF` | Fig. 4B | `plot_all_datasets.py --figure confounds` |
+| `Fig5D-E_sergio` | Fig. 5D, E | `plot_sergio.py` |
+| `FigS4E-F_celltypist_labels` | Fig. S4E, F | `plot_celltypist_labels.py` |
+| `FigS6D-E_patient_holdout_RF` | Fig. S6D, E | `plot_all_datasets.py --figure donors` |
+| `FigS10A_retention_hvgs`, `FigS10B_retention_markers`, `FigS10C_retention_housekeeping` | Fig. S10A to C | `make_manuscript_figures.py` |
+| `FigS11_fold_restricted_selection_RF` | Fig. S11 | `plot_all_datasets.py --figure foldsafe` |
+| `TableS8_matched_gene_numbers.csv` | Table S8 | `build_tables.py` |
+| `TableS9_classifier_comparison.csv` | Table S9 | from `results/` (10% subsets, nine classifiers) |
 
-### Model
+Panels of the original submission (Fig. 1, 2, 5A to C and the remaining
+supplementary panels) are drawn by `plot_merged_line_all.py` and the notebooks
+in `code/preprocessing/`.
 
-| Key | Type | Description |
-|---|---|---|
-| `model_name` | `str` | `RF` |
-| `opt_model` | `0/1` | `1` uses optimised (grid-searched) hyperparameters |
-| `random_state` | `int` | Global random seed |
-| `num_runs` | `int` | Repetitions per condition |
+## 3. Rerun the analyses
 
-### Gene-subset flags (mutually exclusive)
+### Data
 
-| Key | Description |
+Raw data are public and are not stored here.
+
+| Dataset | Source |
 |---|---|
-| `use_only_hvgs` | Restrict to HVGs |
-| `use_only_non_hvgs` | Restrict to non-HVGs |
-| `use_only_hk_genes` | Restrict to housekeeping genes |
-| `use_only_mt_genes` | Restrict to mitochondrial genes |
-| `use_union_of_cluster_genes` | Restrict to union-of-cluster marker genes |
-| `use_uc_plus` | Union-cluster genes + additional HVG/FS genes |
-| `use_only_fs_list` | Restrict to genes from an external FS list (`fs_list_file_path`) |
+| PBMC-3k, PBMC-10k | 10x Genomics datasets |
+| Cell-line mixtures (10x, Drop-seq, CEL-seq2) | Tian et al. 2019 |
+| FACS-sorted PBMCs (Group I, Group II) | Zheng et al. 2017 |
+| Breast cancer atlases | Wu et al. 2021; Qian et al. 2020 |
+| Housekeeping genes | HRT Atlas v1.0 |
 
-### Experiment toggles
+Build the processed files with the notebooks in `code/preprocessing/` (see the
+README there) and place them in a folder named `Data/` in the repository root
+(a symbolic link also works):
 
-| Key | Description |
-|---|---|
-| `run_with_all_features` | Evaluate classifier with the full feature set |
-| `run_random_train_test_split` | Evaluate over `num_runs` random train/test splits |
-| `run_var_random_subsets_of_all_features` | Sweep over random gene subsets of increasing size (`feature_ticks_ranges`) |
-| `run_topk_fs_evaluation` | Evaluate Lasso / ElasticNet / RF-importance top-k subsets over `k_list` |
-| `run_perc_random_subset_selected_features` | Random % subsets of the chosen gene set |
-| `run_random_subset_selected_features` | Fixed-size random subsets of the chosen gene set |
-| `run_null_model` | Include a majority-class null-model baseline |
-| `get_sparsity_summary` | Compute and save dataset sparsity statistics |
-
-### Sweep parameters
-
-| Key | Default | Description |
-|---|---|---|
-| `feature_ticks_ranges` | `[[10, 301, 10]]` | `[start, stop, step]` ranges for absolute feature-count sweeps |
-| `feature_ticks_perc_ranges` | `[[0.1, 1.0, 0.1], ...]` | Percentage sweep ranges |
-| `k_list` | `[5, 10, 20, 50]` | Top-k values for FS evaluation |
-| `remove_cols` | `false` | `false` = independent random sampling (with replacement); `true` = random partition (no overlap) |
-
-### Output / display
-
-| Key | Description |
-|---|---|
-| `interactive` | Set to `0` for all unattended / tmux runs — avoids blocking `input()` calls |
-| `debug` | `1` enables verbose diagnostic output |
-| `show_progress_bar` | `1` shows a progress spinner (TTY only) |
-| `save_cm_subset_selected_features` | `1` saves per-subset confusion-matrix PDFs |
-
----
-
-## Outputs
-
-All outputs are written to an automatically created subdirectory of `./Plots/`:
-
-| `train_test_sep` | Output path |
-|---|---|
-| `0` | `./Plots/<dataset>/<model_name>/[<gene_subset>/]` |
-| `1` | `./Plots/<dataset>/test_<test_dataset>/<model_name>_train_test_sep/[<gene_subset>/]` |
-
-`<gene_subset>` is one of `hvgs`, `non_hvgs`, `mt_genes`, `hk_genes`, `union_cluster_genes`, `uc_plus`, `fs_list` — present only when the corresponding flag is `1`.
-
-| Toggle | Files produced |
-|---|---|
-| `run_with_all_features` | Console/log only (no file) |
-| `run_random_train_test_split` | Confusion-matrix PDF + `random_train_test_split_results_<dataset>.csv` |
-| `run_var_random_subsets_of_all_features` | `<dataset>_<model>_(D/O)_random_features_all_extended_results.csv` |
-| `run_topk_fs_evaluation` | `fs_topk_summary.csv` |
-| `run_perc_random_subset_selected_features` | Extended-results CSV per percentage size |
-| `run_random_subset_selected_features` | Extended-results CSV per subset size |
-| `get_sparsity_summary` | `<dataset>_sparsity_summary.csv` |
-
-Console output additionally logs dataset shape, class balance, and per-experiment timing. Log files are saved to `logs/<session_name>_output.log` when using the tmux runner.
-
----
-
-## Reproducing Paper Results
-
-Each experiment in the paper maps to a specific `config.yaml` configuration. The general workflow is:
-
-1. Obtain and place the relevant dataset at the path specified in `config.yaml`.
-2. Set `dataset`, `filepath`, `target`, `model_name`, and the appropriate experiment toggle.
-3. Set `num_runs: 20` and `random_state: 42` to match the paper's settings.
-4. Run via `./run_benchmark_tmux.sh <descriptive_session_name>`.
-5. Results appear in `./Plots/<dataset>/` and `logs/<session_name>_output.log`.
-
-> **Example** — reproducing the SERGIO high-variance 50-gene experiment:
-> ```yaml
-> dataset: 50_60_gene_high_var_sergio_genes_31_onwards
-> filepath: ../Data/Sergio/50_60_gene_high_var_sergio_genes_31_onwards.csv
-> model_name: RF
-> run_var_random_subsets_of_all_features: 1
-> num_runs: 20
-> random_state: 42
-> ```
-> ```bash
-> ./run_benchmark_tmux.sh sergio_high_var_50gene_RF
-> ```
-
-### Figure generation
-
-Publication-quality gene-set performance figures (PR-AUC curves, ROC-AUC curves, Cleveland dot plots, lollipop/gap charts) are produced by `make_geneset_figures.py`:
-
-```bash
-# Edit the LEIDEN_FILES and CT_FILES path variables at the top of the script, then:
-python make_geneset_figures.py
-python make_geneset_figures.py --out ./my_figures   # custom output directory
+```
+Data/
+├── Tian/  Zheng_Data/
+├── pbmc3k_processed/  pbmc3k_after_clustering/
+├── pbmc10k_processed/  pbmc10k_after_clustering/
+├── Wu_2021_HVG1000/  Wu_Qian/  Qian2020_processed/  Data_Qian2020_Breast/
+├── Sergio/
+└── Housekeeping_GenesHuman.csv  Housekeeping_GenesHuman_ENSTIDs.csv
 ```
 
----
+File paths per dataset are listed in `code/datasets.yaml`. Check that every
+dataset loads:
 
-## Feature Selection Methods
+```bash
+python -c "
+import sys; sys.path.insert(0, 'code')
+import scfs_data as s
+for name, cfg in s.REGISTRY.items():
+    X, y = s.load(cfg)
+    print(name, X.shape, len(set(y)), 'classes')
+"
+```
 
-When `run_topk_fs_evaluation: 1`, the following methods are applied:
+### Dataset names
 
-| Method | Implementation | Notes |
+`sc_10x`, `sc_dropseq`, `sc_celseq2` (three cell lines); `sc_10x_5cl`,
+`sc_celseq2_5cl_p3` (five cell lines); `zheng_cd4` (Group I), `zheng_selected`
+(Group II); `pbmc3k_celltypist_raw`, `pbmc10k_celltypist_raw` (CellTypist
+labels without majority voting; `_labels` = majority-voted);
+`pbmc3k_1000hvgs_leiden0_02`, `_leiden0_5`, `_leiden2_0`; `wu_breast_20k`,
+`qian_breast`.
+
+### Analyses
+
+Replace `sc_10x` by any dataset name. Each script prints its options with `--help`.
+
+| Analysis | Command | Output in `results/` |
 |---|---|---|
-| **Lasso** | `LogisticRegressionCV(penalty='l1', solver='saga')` | Falls back to `SGDClassifier(penalty='l1')` for `p > 10,000, n < 2,000` |
-| **Elastic Net** | `ElasticNetCV` | Combines L1 + L2 penalties |
-| **RF Importance** | `RandomForestClassifier` mean decrease in impurity | Aggregated across all trees |
-| **Boruta** | `BorutaPy` | Optional — requires `pip install boruta` |
-| **ReliefF** | `skrebate.ReliefF` | Optional — requires `pip install skrebate` |
-| **HSIC Lasso** | `pyHSICLasso` | Optional — requires `pip install pyHSICLasso` |
+| Percentage sweep (0.1% to 10% of a gene class), 8 classifiers | `python code/run_experiment.py --datasets sc_10x --models RF Ridge LR SVM ET MLP XGB --flags "run_random_subsets_selected_features=1 use_feature_ticks_perc_ranges=1"` then `./code/collect_summary_results.sh` | `<dataset>/<MODEL>/<gene_class>/` |
+| Whole-class baseline | same, with `--flags "run_perc_random_subset_selected_features=1 perc_random_subset_selected_features_subsets=[100]"` | `<dataset>/<MODEL>/<gene_class>/` |
+| kNN sweep | `python code/knn_sweep.py --dataset sc_10x` | `<dataset>/kNN/` |
+| kNN on the stored 1%, 5%, 10% subsets | `python code/knn_pct_subsets.py --dataset sc_10x` | `knn_pct_*.csv` |
+| Matched gene numbers | `python code/matched_budgets.py --dataset sc_10x --budgets 10 20 50 100 200 250 500 1000` | `matched_budget_*.csv` |
+| kNN at matched gene numbers | `python code/knn_grid.py --dataset sc_10x` | `knn_grid_*.csv` |
+| Number of RF trees | `python code/rf_trees_sensitivity.py --dataset sc_10x` | `rf_trees_sensitivity_*.csv` |
+| Variability thirds | `python code/strata_high_med_low.py --all` | `strata_high_med_low*.csv` |
+| QC covariates only | `python code/qc_only_baseline.py` | `qc_only_baseline*.csv` |
+| Abundance-matched, depth-equalised, pseudobulk controls | `python code/confound_controls.py --mode matched --dataset sc_10x` (also `depth`, `pseudobulk`) | `confound_<mode>_*.csv` |
+| Fold-restricted HVGs and markers | `python code/foldsafe_full.py --dataset sc_10x` | `foldsafe_full_*.csv` |
+| Fold-restricted markers, PBMC-10k | `python code/foldsafe_uc.py` | `foldsafe_uc_pbmc10k.csv` |
+| DUBStepR, mixHVG, triku vs random genes | `python code/curated_vs_random.py --all --pool fs_list_triku --out results/curated_triku_all_vs_random.csv` | `curated_*_vs_random_*.csv` |
+| Fold-restricted DUBStepR, mixHVG, triku | `python code/selector_foldsafe.py --selector triku --dataset sc_10x` | `selector_foldsafe_*.csv` |
+| CellTypist labels without majority voting | `python code/celltypist_raw_labels.py --dataset pbmc3k_celltypist_labels` | label file in `Data/` |
+| Cross-protocol transfer | `python code/cross_protocol.py` | `cross_protocol.csv` |
+| Patient hold-out (Wu, Qian) | `python code/patient_holdout.py --cohort wu` | `patient_holdout_*.csv` |
+| Cross-cohort (Wu to Qian) | `python code/wu_qian_crosscohort.py` | `wu_qian_crosscohort.csv` |
+| Retrained CellTypist and ACTINN | `python code/retrained_methods_curves.py --dataset sc_10x --method celltypist` | `<dataset>/<method>_retrained/` |
+| Pretrained CellTypist | `python code/frozen_celltypist_curves.py --dataset zheng_selected` | `<dataset>/celltypist_frozen/` |
+| Geneformer with logistic probe (GPU) | `python code/geneformer_probe.py --dataset sc_10x --pcts 10` | `<dataset>/geneformer_probe/` |
+| Annotation models across cohorts | `python code/cross_cohort_annotation.py --method celltypist` | `cross_cohort/` |
 
-Optional methods are automatically skipped if the corresponding package is not installed.
+The percentage sweeps write to `Plots/`; `collect_summary_results.sh` copies the
+summary files into `results/`. SERGIO data are generated and prepared with
+`code/preprocessing/synthetic_data_generation.ipynb` and
+`synthetic_data_prep.ipynb`, then run through the percentage sweep.
 
----
+Full sweeps over all datasets and classifiers take several days on a
+multi-core machine. Add small values (for example `--budgets 50 --draws 2`)
+for a quick test.
 
-## Data Availability
+### Feature-selection methods (R and triku)
 
-Raw data for real datasets are publicly available from the sources listed in the [Datasets](#datasets) table. SERGIO simulation scripts are included in `synthetic_data_generation.ipynb`. Pre-processed files required at runtime (`../Data/`) must be generated using the per-dataset preprocessing notebooks included in this repository. No raw data files are committed to this repository.
+DUBStepR 1.2.0 and mixhvg 1.0.1 need R 4.5; triku 2.2.0 needs its own Python
+environment (scanpy 1.11.5). Gene lists already computed are in `inputs/`.
+To recompute them see `code/dubstepr/README.md` and `code/selectors/`. For the
+fold-restricted runs, point to the interpreters:
 
----
+```bash
+export RSCRIPT=/path/to/Rscript          # R with DUBStepR and mixhvg
+export TRIKU_PYTHON=/path/to/python      # Python with triku
+```
 
-## Citation
+### Geneformer
 
-> Neekhra B, Priyadarshi S and Natarajan KN (2026) *scFeatureSelection: systematic evaluation of feature selection strategies reveals transcriptomic redundancy in single-cell RNA sequencing (under review)*
+Use a separate environment with a GPU:
 
-If you use this code in your research, please cite the associated manuscript.
-DOI: 10.5281/zenodo.21862817
+```bash
+python3 -m venv gpu_env && source gpu_env/bin/activate
+pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+pip install -r requirements-geneformer.txt
+```
 
----
+The pip install leaves Git-LFS pointer files in place of the Geneformer
+dictionaries (`*_gc104M.pkl`). Download the real files from
+`ctheodoris/Geneformer` on Hugging Face into the installed `geneformer/`
+folder before the first run.
+
+## Settings
+
+- Classifiers are defined in `get_model` (`code/fs_utils.py`): Random Forest,
+  Extra Trees, logistic regression, linear SVM, Ridge, MLP, XGBoost; kNN (k = 15)
+  in the `knn_*` scripts. Class weights are balanced where supported.
+- Random Forest: 100 trees in the percentage sweeps and whole-class baselines;
+  500 in the matched gene-number, feature-selection and QC-only analyses; 300 in
+  the fold-restricted, technical-covariate and cross-protocol analyses; 200 in
+  the patient-held-out and cross-cohort analyses. No depth limit.
+- Sweep settings are in `code/config.yaml`; any key can be overridden per run
+  through `--flags` (`run_experiment.py`) or `EXTRA_OVERRIDES` (`run_all_models.sh`).
 
 ## License
 
-This project is licensed under the **Apache License 2.0** — see [LICENSE](LICENSE) for details.
-
-The R utilities (`util.R`, `select_pure_pbmc.R`) contain code originally Copyright © 2016 10x Genomics, Inc., distributed under the same Apache 2.0 licence.
+See `LICENSE`.

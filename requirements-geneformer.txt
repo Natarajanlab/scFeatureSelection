@@ -1,0 +1,13 @@
+# Separate GPU environment, needed only for code/geneformer_probe.py and
+# code/cross_cohort_annotation.py --method geneformer.
+# Install torch first:
+#   pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1
+transformers==4.57.6      # must stay below 5
+datasets==5.0.1
+anndata==0.12.19
+scanpy==1.11.5
+scikit-learn==1.9.0
+pyyaml
+pyarrow
+geneformer @ git+https://huggingface.co/ctheodoris/Geneformer@04c2b2e84da7c0f385c3f9ad8f3ec24bab6650e5

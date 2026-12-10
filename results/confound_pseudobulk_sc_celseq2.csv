@@ -1,0 +1,21 @@
+dataset,mode,gene_class,n_genes,model,note,real,random_uniform,random_matched,vs_uniform,vs_matched
+sc_celseq2,pseudobulk,union_cluster_genes,50,RF,"pseudobulk pools of 10, n=27",1.0,1.0,1.0,0.0,0.0
+sc_celseq2,pseudobulk,union_cluster_genes,50,Ridge,"pseudobulk pools of 10, n=27",1.0,0.9805555555555555,1.0,0.019444444444444486,0.0
+sc_celseq2,pseudobulk,hvgs,50,RF,"pseudobulk pools of 10, n=27",1.0,1.0,1.0,0.0,0.0
+sc_celseq2,pseudobulk,hvgs,50,Ridge,"pseudobulk pools of 10, n=27",0.9833333333333332,0.9805555555555555,1.0,0.002777777777777657,-0.01666666666666683
+sc_celseq2,pseudobulk,hvgs,100,RF,"pseudobulk pools of 10, n=27",1.0,1.0,1.0,0.0,0.0
+sc_celseq2,pseudobulk,hvgs,100,Ridge,"pseudobulk pools of 10, n=27",1.0,1.0,1.0,0.0,0.0
+sc_celseq2,pseudobulk,hvgs,200,RF,"pseudobulk pools of 10, n=27",1.0,1.0,1.0,0.0,0.0
+sc_celseq2,pseudobulk,hvgs,200,Ridge,"pseudobulk pools of 10, n=27",1.0,1.0,1.0,0.0,0.0
+sc_celseq2,pseudobulk,hk_genes,50,RF,"pseudobulk pools of 10, n=27",1.0,1.0,1.0,0.0,0.0
+sc_celseq2,pseudobulk,hk_genes,50,Ridge,"pseudobulk pools of 10, n=27",1.0,0.9805555555555555,1.0,0.019444444444444486,0.0
+sc_celseq2,pseudobulk,hk_genes,100,RF,"pseudobulk pools of 10, n=27",1.0,1.0,1.0,0.0,0.0
+sc_celseq2,pseudobulk,hk_genes,100,Ridge,"pseudobulk pools of 10, n=27",1.0,1.0,1.0,0.0,0.0
+sc_celseq2,pseudobulk,hk_genes,200,RF,"pseudobulk pools of 10, n=27",1.0,1.0,1.0,0.0,0.0
+sc_celseq2,pseudobulk,hk_genes,200,Ridge,"pseudobulk pools of 10, n=27",1.0,1.0,1.0,0.0,0.0
+sc_celseq2,pseudobulk,non_hvgs,50,RF,"pseudobulk pools of 10, n=27",0.9638888888888889,1.0,1.0,-0.036111111111111094,-0.036111111111111094
+sc_celseq2,pseudobulk,non_hvgs,50,Ridge,"pseudobulk pools of 10, n=27",0.9369444444444446,0.9805555555555555,0.9888888888888889,-0.043611111111110934,-0.05194444444444435
+sc_celseq2,pseudobulk,non_hvgs,100,RF,"pseudobulk pools of 10, n=27",1.0,1.0,1.0,0.0,0.0
+sc_celseq2,pseudobulk,non_hvgs,100,Ridge,"pseudobulk pools of 10, n=27",1.0,1.0,1.0,0.0,0.0
+sc_celseq2,pseudobulk,non_hvgs,200,RF,"pseudobulk pools of 10, n=27",1.0,1.0,1.0,0.0,0.0
+sc_celseq2,pseudobulk,non_hvgs,200,Ridge,"pseudobulk pools of 10, n=27",1.0,1.0,1.0,0.0,0.0

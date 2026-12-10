@@ -1,0 +1,15 @@
+dataset,model,gene_class,n_genes,pool,pr_auc
+sc_dropseq,kNN,hvgs,50,1000,0.9582221645340582
+sc_dropseq,kNN,hvgs,100,1000,0.9908304482850007
+sc_dropseq,kNN,hvgs,200,1000,0.997835929693515
+sc_dropseq,kNN,hvgs,1000,1000,1.0
+sc_dropseq,kNN,non_hvgs,50,14127,0.6269762352391811
+sc_dropseq,kNN,non_hvgs,100,14127,0.7545447634456284
+sc_dropseq,kNN,non_hvgs,200,14127,0.9193465309669018
+sc_dropseq,kNN,non_hvgs,14127,14127,0.9970238095238094
+sc_dropseq,kNN,hk_genes,50,1987,0.6701322204260102
+sc_dropseq,kNN,hk_genes,100,1987,0.8420526618687811
+sc_dropseq,kNN,hk_genes,200,1987,0.9404035031771741
+sc_dropseq,kNN,hk_genes,1987,1987,0.9984126984126984
+sc_dropseq,kNN,union_cluster_genes,50,60,0.9996825396825397
+sc_dropseq,kNN,union_cluster_genes,60,60,1.0

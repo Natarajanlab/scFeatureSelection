@@ -1,0 +1,23 @@
+dataset,mode,gene_class,n_genes,model,note,real,random_uniform,random_matched,vs_uniform,vs_matched
+sc_10x_5cl,pseudobulk,union_cluster_genes,50,RF,"pseudobulk pools of 10, n=389",1.0,0.9999692307692307,1.0,3.076923076927862e-05,0.0
+sc_10x_5cl,pseudobulk,union_cluster_genes,50,Ridge,"pseudobulk pools of 10, n=389",1.0,0.999871794871795,1.0,0.00012820512820499452,0.0
+sc_10x_5cl,pseudobulk,union_cluster_genes,100,RF,"pseudobulk pools of 10, n=389",1.0,1.0,1.0,0.0,0.0
+sc_10x_5cl,pseudobulk,union_cluster_genes,100,Ridge,"pseudobulk pools of 10, n=389",1.0,1.0,1.0,0.0,0.0
+sc_10x_5cl,pseudobulk,hvgs,50,RF,"pseudobulk pools of 10, n=389",1.0,0.9999692307692307,1.0,3.076923076927862e-05,0.0
+sc_10x_5cl,pseudobulk,hvgs,50,Ridge,"pseudobulk pools of 10, n=389",1.0,0.999871794871795,1.0,0.00012820512820499452,0.0
+sc_10x_5cl,pseudobulk,hvgs,100,RF,"pseudobulk pools of 10, n=389",1.0,1.0,1.0,0.0,0.0
+sc_10x_5cl,pseudobulk,hvgs,100,Ridge,"pseudobulk pools of 10, n=389",1.0,1.0,1.0,0.0,0.0
+sc_10x_5cl,pseudobulk,hvgs,200,RF,"pseudobulk pools of 10, n=389",1.0,1.0,1.0,0.0,0.0
+sc_10x_5cl,pseudobulk,hvgs,200,Ridge,"pseudobulk pools of 10, n=389",1.0,1.0,1.0,0.0,0.0
+sc_10x_5cl,pseudobulk,hk_genes,50,RF,"pseudobulk pools of 10, n=389",1.0,0.9999692307692307,1.0,3.076923076927862e-05,0.0
+sc_10x_5cl,pseudobulk,hk_genes,50,Ridge,"pseudobulk pools of 10, n=389",1.0,0.999871794871795,1.0,0.00012820512820499452,0.0
+sc_10x_5cl,pseudobulk,hk_genes,100,RF,"pseudobulk pools of 10, n=389",1.0,1.0,1.0,0.0,0.0
+sc_10x_5cl,pseudobulk,hk_genes,100,Ridge,"pseudobulk pools of 10, n=389",1.0,1.0,1.0,0.0,0.0
+sc_10x_5cl,pseudobulk,hk_genes,200,RF,"pseudobulk pools of 10, n=389",1.0,1.0,1.0,0.0,0.0
+sc_10x_5cl,pseudobulk,hk_genes,200,Ridge,"pseudobulk pools of 10, n=389",1.0,1.0,1.0,0.0,0.0
+sc_10x_5cl,pseudobulk,non_hvgs,50,RF,"pseudobulk pools of 10, n=389",1.0,0.9999692307692307,1.0,3.076923076927862e-05,0.0
+sc_10x_5cl,pseudobulk,non_hvgs,50,Ridge,"pseudobulk pools of 10, n=389",0.9999692307692307,0.999871794871795,0.9999692307692307,9.74358974357159e-05,0.0
+sc_10x_5cl,pseudobulk,non_hvgs,100,RF,"pseudobulk pools of 10, n=389",1.0,1.0,1.0,0.0,0.0
+sc_10x_5cl,pseudobulk,non_hvgs,100,Ridge,"pseudobulk pools of 10, n=389",1.0,1.0,1.0,0.0,0.0
+sc_10x_5cl,pseudobulk,non_hvgs,200,RF,"pseudobulk pools of 10, n=389",1.0,1.0,1.0,0.0,0.0
+sc_10x_5cl,pseudobulk,non_hvgs,200,Ridge,"pseudobulk pools of 10, n=389",1.0,1.0,1.0,0.0,0.0

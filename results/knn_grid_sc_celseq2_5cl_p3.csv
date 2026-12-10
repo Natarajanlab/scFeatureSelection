@@ -1,0 +1,16 @@
+dataset,model,gene_class,n_genes,pool,pr_auc
+sc_celseq2_5cl_p3,kNN,hvgs,50,1000,0.8878448879293173
+sc_celseq2_5cl_p3,kNN,hvgs,100,1000,0.9551298114514839
+sc_celseq2_5cl_p3,kNN,hvgs,200,1000,0.9757255220146114
+sc_celseq2_5cl_p3,kNN,hvgs,1000,1000,0.9947063492063493
+sc_celseq2_5cl_p3,kNN,non_hvgs,50,12426,0.47585071915054644
+sc_celseq2_5cl_p3,kNN,non_hvgs,100,12426,0.6351266637426886
+sc_celseq2_5cl_p3,kNN,non_hvgs,200,12426,0.7449637077160137
+sc_celseq2_5cl_p3,kNN,non_hvgs,12426,12426,0.9812698412698413
+sc_celseq2_5cl_p3,kNN,hk_genes,50,2004,0.4571568732686645
+sc_celseq2_5cl_p3,kNN,hk_genes,100,2004,0.6114329067438288
+sc_celseq2_5cl_p3,kNN,hk_genes,200,2004,0.6745701093569676
+sc_celseq2_5cl_p3,kNN,hk_genes,2004,2004,0.9435606060606061
+sc_celseq2_5cl_p3,kNN,union_cluster_genes,50,100,0.9830846552071859
+sc_celseq2_5cl_p3,kNN,union_cluster_genes,100,100,0.9939710550887021
+sc_celseq2_5cl_p3,kNN,union_cluster_genes,100,100,0.9939710550887021
