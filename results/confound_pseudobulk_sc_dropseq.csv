@@ -1,0 +1,21 @@
+dataset,mode,gene_class,n_genes,model,note,real,random_uniform,random_matched,vs_uniform,vs_matched
+sc_dropseq,pseudobulk,union_cluster_genes,50,RF,"pseudobulk pools of 10, n=21",1.0,1.0,1.0,0.0,0.0
+sc_dropseq,pseudobulk,union_cluster_genes,50,Ridge,"pseudobulk pools of 10, n=21",1.0,0.9888888888888889,1.0,0.011111111111111072,0.0
+sc_dropseq,pseudobulk,hvgs,50,RF,"pseudobulk pools of 10, n=21",1.0,1.0,1.0,0.0,0.0
+sc_dropseq,pseudobulk,hvgs,50,Ridge,"pseudobulk pools of 10, n=21",0.9944444444444445,0.9888888888888889,0.9761111111111112,0.005555555555555536,0.018333333333333313
+sc_dropseq,pseudobulk,hvgs,100,RF,"pseudobulk pools of 10, n=21",1.0,1.0,1.0,0.0,0.0
+sc_dropseq,pseudobulk,hvgs,100,Ridge,"pseudobulk pools of 10, n=21",1.0,1.0,1.0,0.0,0.0
+sc_dropseq,pseudobulk,hvgs,200,RF,"pseudobulk pools of 10, n=21",1.0,1.0,1.0,0.0,0.0
+sc_dropseq,pseudobulk,hvgs,200,Ridge,"pseudobulk pools of 10, n=21",1.0,1.0,1.0,0.0,0.0
+sc_dropseq,pseudobulk,hk_genes,50,RF,"pseudobulk pools of 10, n=21",1.0,1.0,1.0,0.0,0.0
+sc_dropseq,pseudobulk,hk_genes,50,Ridge,"pseudobulk pools of 10, n=21",1.0,0.9888888888888889,1.0,0.011111111111111072,0.0
+sc_dropseq,pseudobulk,hk_genes,100,RF,"pseudobulk pools of 10, n=21",1.0,1.0,1.0,0.0,0.0
+sc_dropseq,pseudobulk,hk_genes,100,Ridge,"pseudobulk pools of 10, n=21",1.0,1.0,1.0,0.0,0.0
+sc_dropseq,pseudobulk,hk_genes,200,RF,"pseudobulk pools of 10, n=21",1.0,1.0,1.0,0.0,0.0
+sc_dropseq,pseudobulk,hk_genes,200,Ridge,"pseudobulk pools of 10, n=21",1.0,1.0,1.0,0.0,0.0
+sc_dropseq,pseudobulk,non_hvgs,50,RF,"pseudobulk pools of 10, n=21",1.0,1.0,0.9944444444444445,0.0,0.005555555555555536
+sc_dropseq,pseudobulk,non_hvgs,50,Ridge,"pseudobulk pools of 10, n=21",0.9638888888888889,0.9888888888888889,0.9944444444444445,-0.025000000000000022,-0.030555555555555558
+sc_dropseq,pseudobulk,non_hvgs,100,RF,"pseudobulk pools of 10, n=21",1.0,1.0,1.0,0.0,0.0
+sc_dropseq,pseudobulk,non_hvgs,100,Ridge,"pseudobulk pools of 10, n=21",1.0,1.0,1.0,0.0,0.0
+sc_dropseq,pseudobulk,non_hvgs,200,RF,"pseudobulk pools of 10, n=21",1.0,1.0,1.0,0.0,0.0
+sc_dropseq,pseudobulk,non_hvgs,200,Ridge,"pseudobulk pools of 10, n=21",1.0,1.0,1.0,0.0,0.0

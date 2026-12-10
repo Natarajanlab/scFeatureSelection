@@ -1,0 +1,16 @@
+dataset,model,gene_class,n_genes,pool,pr_auc
+zheng_selected,kNN,hvgs,50,1000,0.7231923095574639
+zheng_selected,kNN,hvgs,100,1000,0.8497675429186531
+zheng_selected,kNN,hvgs,200,1000,0.9025313819703225
+zheng_selected,kNN,hvgs,1000,1000,0.9863745512975359
+zheng_selected,kNN,non_hvgs,50,17693,0.28765828284580475
+zheng_selected,kNN,non_hvgs,100,17693,0.4174644228845984
+zheng_selected,kNN,non_hvgs,200,17693,0.4101618111162778
+zheng_selected,kNN,non_hvgs,17693,17693,0.5511425175444759
+zheng_selected,kNN,hk_genes,50,2063,0.4105907251225254
+zheng_selected,kNN,hk_genes,100,2063,0.41665703330206894
+zheng_selected,kNN,hk_genes,200,2063,0.45571149674114475
+zheng_selected,kNN,hk_genes,2063,2063,0.5193309192496174
+zheng_selected,kNN,union_cluster_genes,50,114,0.9562511493736846
+zheng_selected,kNN,union_cluster_genes,100,114,0.9856836336020678
+zheng_selected,kNN,union_cluster_genes,114,114,0.9888044699797949

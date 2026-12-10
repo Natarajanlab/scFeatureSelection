@@ -1,0 +1,74 @@
+{
+ "sc_10x": {
+  "hvgs": 1000,
+  "non_hvgs": 15468,
+  "hk_genes": 2019,
+  "union_cluster_genes": 60
+ },
+ "sc_10x_5cl": {
+  "hvgs": 1000,
+  "non_hvgs": 10786,
+  "hk_genes": 2051,
+  "union_cluster_genes": 100
+ },
+ "sc_dropseq": {
+  "hvgs": 1000,
+  "non_hvgs": 14127,
+  "hk_genes": 1987,
+  "union_cluster_genes": 60
+ },
+ "sc_celseq2": {
+  "hvgs": 1000,
+  "non_hvgs": 27204,
+  "hk_genes": 2036,
+  "union_cluster_genes": 60
+ },
+ "sc_celseq2_5cl_p3": {
+  "hvgs": 1000,
+  "non_hvgs": 12426,
+  "hk_genes": 2004,
+  "union_cluster_genes": 100
+ },
+ "zheng_selected": {
+  "hvgs": 1000,
+  "non_hvgs": 17693,
+  "hk_genes": 2063,
+  "union_cluster_genes": 114
+ },
+ "zheng_cd4": {
+  "hvgs": 1000,
+  "non_hvgs": 17693,
+  "hk_genes": 2063,
+  "union_cluster_genes": 57
+ },
+ "pbmc3k_1000hvgs_leiden0_02": {
+  "hvgs": 1000,
+  "non_hvgs": 12714,
+  "hk_genes": 2057,
+  "union_cluster_genes": 56
+ },
+ "pbmc3k_1000hvgs_leiden0_5": {
+  "hvgs": 1000,
+  "non_hvgs": 12714,
+  "hk_genes": 2057,
+  "union_cluster_genes": 98
+ },
+ "pbmc3k_celltypist_labels": {
+  "hvgs": 1000,
+  "non_hvgs": 12714,
+  "hk_genes": 2057,
+  "union_cluster_genes": 96
+ },
+ "pbmc3k_1000hvgs_leiden2_0": {
+  "hvgs": 1000,
+  "non_hvgs": 12714,
+  "hk_genes": 2057,
+  "union_cluster_genes": 198
+ },
+ "pbmc10k_celltypist_labels": {
+  "hvgs": 1000,
+  "non_hvgs": 32538,
+  "hk_genes": 2148,
+  "union_cluster_genes": 143
+ }
+}

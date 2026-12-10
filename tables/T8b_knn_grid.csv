@@ -1,0 +1,160 @@
+dataset                  , model, gene_class         , n_genes, pool , pr_auc
+pbmc10k_celltypist_labels, kNN  , hvgs               ,      50,  1000, 0.623348585180503
+pbmc10k_celltypist_labels, kNN  , hvgs               ,     100,  1000, 0.7423167087833576
+pbmc10k_celltypist_labels, kNN  , hvgs               ,     200,  1000, 0.9068831271652324
+pbmc10k_celltypist_labels, kNN  , hvgs               ,    1000,  1000, 0.9752881465456404
+pbmc10k_celltypist_labels, kNN  , non_hvgs           ,      50, 32538, 0.2912668301629204
+pbmc10k_celltypist_labels, kNN  , non_hvgs           ,     100, 32538, 0.3100196605003614
+pbmc10k_celltypist_labels, kNN  , non_hvgs           ,     200, 32538, 0.4593635690835951
+pbmc10k_celltypist_labels, kNN  , non_hvgs           ,   32538, 32538, 0.9842656800802234
+pbmc10k_celltypist_labels, kNN  , hk_genes           ,      50,  2148, 0.4063612488627619
+pbmc10k_celltypist_labels, kNN  , hk_genes           ,     100,  2148, 0.5169509715139597
+pbmc10k_celltypist_labels, kNN  , hk_genes           ,     200,  2148, 0.6067792433380443
+pbmc10k_celltypist_labels, kNN  , hk_genes           ,    2148,  2148, 0.8840725826224596
+pbmc10k_celltypist_labels, kNN  , union_cluster_genes,      50,   143, 0.9736206082800488
+pbmc10k_celltypist_labels, kNN  , union_cluster_genes,     100,   143, 0.988852587412255
+pbmc10k_celltypist_labels, kNN  , union_cluster_genes,     143,   143, 0.9950631686765166
+sc_celseq2               , kNN  , hvgs               ,      50,  1000, 0.954111381509635
+sc_celseq2               , kNN  , hvgs               ,     100,  1000, 0.9932277395733522
+sc_celseq2               , kNN  , hvgs               ,     200,  1000, 0.9892922393322944
+sc_celseq2               , kNN  , hvgs               ,    1000,  1000, 1.0
+sc_celseq2               , kNN  , non_hvgs           ,      50, 27204, 0.6350716514410826
+sc_celseq2               , kNN  , non_hvgs           ,     100, 27204, 0.7514476354379459
+sc_celseq2               , kNN  , non_hvgs           ,     200, 27204, 0.8411096295464775
+sc_celseq2               , kNN  , non_hvgs           ,   27204, 27204, 1.0
+sc_celseq2               , kNN  , hk_genes           ,      50,  2036, 0.744215821596107
+sc_celseq2               , kNN  , hk_genes           ,     100,  2036, 0.8314010836253047
+sc_celseq2               , kNN  , hk_genes           ,     200,  2036, 0.9456842249312352
+sc_celseq2               , kNN  , hk_genes           ,    2036,  2036, 1.0
+sc_celseq2               , kNN  , union_cluster_genes,      50,    60, 1.0
+sc_celseq2               , kNN  , union_cluster_genes,      60,    60, 1.0
+sc_10x_5cl               , kNN  , hvgs               ,      50,  1000, 0.983818445878282
+sc_10x_5cl               , kNN  , hvgs               ,     100,  1000, 0.9913261987971516
+sc_10x_5cl               , kNN  , hvgs               ,     200,  1000, 0.9922486901777802
+sc_10x_5cl               , kNN  , hvgs               ,    1000,  1000, 0.9943647158190284
+sc_10x_5cl               , kNN  , non_hvgs           ,      50, 10786, 0.6636333177982097
+sc_10x_5cl               , kNN  , non_hvgs           ,     100, 10786, 0.8185725795931157
+sc_10x_5cl               , kNN  , non_hvgs           ,     200, 10786, 0.9460310234551744
+sc_10x_5cl               , kNN  , non_hvgs           ,   10786, 10786, 0.9967563394823172
+sc_10x_5cl               , kNN  , hk_genes           ,      50,  2051, 0.6879860861247903
+sc_10x_5cl               , kNN  , hk_genes           ,     100,  2051, 0.8443833592327016
+sc_10x_5cl               , kNN  , hk_genes           ,     200,  2051, 0.9220220408588148
+sc_10x_5cl               , kNN  , hk_genes           ,    2051,  2051, 0.9954833165444864
+sc_10x_5cl               , kNN  , union_cluster_genes,      50,   100, 0.9961177188438104
+sc_10x_5cl               , kNN  , union_cluster_genes,     100,   100, 0.9938515545076032
+sc_10x_5cl               , kNN  , union_cluster_genes,     100,   100, 0.9938515545076032
+sc_10x                   , kNN  , hvgs               ,      50,  1000, 0.9926336553342836
+sc_10x                   , kNN  , hvgs               ,     100,  1000, 0.9934705901509988
+sc_10x                   , kNN  , hvgs               ,     200,  1000, 0.9905958916970896
+sc_10x                   , kNN  , hvgs               ,    1000,  1000, 0.99049197700378
+sc_10x                   , kNN  , non_hvgs           ,      50, 15468, 0.9044684391836548
+sc_10x                   , kNN  , non_hvgs           ,     100, 15468, 0.9816595983489532
+sc_10x                   , kNN  , non_hvgs           ,     200, 15468, 0.994866641407794
+sc_10x                   , kNN  , non_hvgs           ,   15468, 15468, 1.0
+sc_10x                   , kNN  , hk_genes           ,      50,  2019, 0.9638214272643456
+sc_10x                   , kNN  , hk_genes           ,     100,  2019, 0.9983800566337192
+sc_10x                   , kNN  , hk_genes           ,     200,  2019, 0.9999725118723136
+sc_10x                   , kNN  , hk_genes           ,    2019,  2019, 1.0
+sc_10x                   , kNN  , union_cluster_genes,      50,    60, 0.99422131714337
+sc_10x                   , kNN  , union_cluster_genes,      60,    60, 0.990409305046108
+zheng_selected           , kNN  , hvgs               ,      50,  1000, 0.7231923095574639
+zheng_selected           , kNN  , hvgs               ,     100,  1000, 0.8497675429186531
+zheng_selected           , kNN  , hvgs               ,     200,  1000, 0.9025313819703225
+zheng_selected           , kNN  , hvgs               ,    1000,  1000, 0.986374551297536
+zheng_selected           , kNN  , non_hvgs           ,      50, 17693, 0.2876582828458047
+zheng_selected           , kNN  , non_hvgs           ,     100, 17693, 0.4174644228845984
+zheng_selected           , kNN  , non_hvgs           ,     200, 17693, 0.4101618111162778
+zheng_selected           , kNN  , non_hvgs           ,   17693, 17693, 0.5511425175444759
+zheng_selected           , kNN  , hk_genes           ,      50,  2063, 0.4105907251225254
+zheng_selected           , kNN  , hk_genes           ,     100,  2063, 0.4166570333020689
+zheng_selected           , kNN  , hk_genes           ,     200,  2063, 0.4557114967411447
+zheng_selected           , kNN  , hk_genes           ,    2063,  2063, 0.5193309192496174
+zheng_selected           , kNN  , union_cluster_genes,      50,   114, 0.9562511493736846
+zheng_selected           , kNN  , union_cluster_genes,     100,   114, 0.9856836336020678
+zheng_selected           , kNN  , union_cluster_genes,     114,   114, 0.9888044699797948
+pbmc10k_celltypist_raw   , kNN  , hvgs               ,      50,  1000, 0.6847608963137374
+pbmc10k_celltypist_raw   , kNN  , hvgs               ,     100,  1000, 0.7968904901550599
+pbmc10k_celltypist_raw   , kNN  , hvgs               ,     200,  1000, 0.9319334724676376
+pbmc10k_celltypist_raw   , kNN  , hvgs               ,    1000,  1000, 0.980203596728254
+pbmc10k_celltypist_raw   , kNN  , non_hvgs           ,      50, 32538, 0.3206823325575499
+pbmc10k_celltypist_raw   , kNN  , non_hvgs           ,     100, 32538, 0.3552114039261559
+pbmc10k_celltypist_raw   , kNN  , non_hvgs           ,     200, 32538, 0.4995550938555176
+pbmc10k_celltypist_raw   , kNN  , non_hvgs           ,   32538, 32538, 0.9687583373723464
+pbmc10k_celltypist_raw   , kNN  , hk_genes           ,      50,  2148, 0.4295093301782974
+pbmc10k_celltypist_raw   , kNN  , hk_genes           ,     100,  2148, 0.505616249761466
+pbmc10k_celltypist_raw   , kNN  , hk_genes           ,     200,  2148, 0.5910554522798528
+pbmc10k_celltypist_raw   , kNN  , hk_genes           ,    2148,  2148, 0.8253190862795237
+pbmc10k_celltypist_raw   , kNN  , union_cluster_genes,      50,   143, 0.9678177377637504
+pbmc10k_celltypist_raw   , kNN  , union_cluster_genes,     100,   143, 0.9791941057147986
+pbmc10k_celltypist_raw   , kNN  , union_cluster_genes,     143,   143, 0.9820211646597948
+pbmc3k_celltypist_raw    , kNN  , hvgs               ,      50,  1000, 0.3697175744067297
+pbmc3k_celltypist_raw    , kNN  , hvgs               ,     100,  1000, 0.4533493003016618
+pbmc3k_celltypist_raw    , kNN  , hvgs               ,     200,  1000, 0.5752269945840082
+pbmc3k_celltypist_raw    , kNN  , hvgs               ,    1000,  1000, 0.7527669352880787
+pbmc3k_celltypist_raw    , kNN  , non_hvgs           ,      50, 12714, 0.3601637578084103
+pbmc3k_celltypist_raw    , kNN  , non_hvgs           ,     100, 12714, 0.3411939034363984
+pbmc3k_celltypist_raw    , kNN  , non_hvgs           ,     200, 12714, 0.4666989851026392
+pbmc3k_celltypist_raw    , kNN  , non_hvgs           ,   12714, 12714, 0.8859184005776592
+pbmc3k_celltypist_raw    , kNN  , hk_genes           ,      50,  2057, 0.3399163504034035
+pbmc3k_celltypist_raw    , kNN  , hk_genes           ,     100,  2057, 0.3901826219655356
+pbmc3k_celltypist_raw    , kNN  , hk_genes           ,     200,  2057, 0.409135213541105
+pbmc3k_celltypist_raw    , kNN  , hk_genes           ,    2057,  2057, 0.6443748507046685
+pbmc3k_celltypist_raw    , kNN  , union_cluster_genes,      50,    96, 0.8564646404814393
+pbmc3k_celltypist_raw    , kNN  , union_cluster_genes,      96,    96, 0.9685311883495908
+sc_celseq2_5cl_p3        , kNN  , hvgs               ,      50,  1000, 0.8878448879293173
+sc_celseq2_5cl_p3        , kNN  , hvgs               ,     100,  1000, 0.955129811451484
+sc_celseq2_5cl_p3        , kNN  , hvgs               ,     200,  1000, 0.9757255220146114
+sc_celseq2_5cl_p3        , kNN  , hvgs               ,    1000,  1000, 0.9947063492063491
+sc_celseq2_5cl_p3        , kNN  , non_hvgs           ,      50, 12426, 0.4758507191505464
+sc_celseq2_5cl_p3        , kNN  , non_hvgs           ,     100, 12426, 0.6351266637426886
+sc_celseq2_5cl_p3        , kNN  , non_hvgs           ,     200, 12426, 0.7449637077160137
+sc_celseq2_5cl_p3        , kNN  , non_hvgs           ,   12426, 12426, 0.9812698412698412
+sc_celseq2_5cl_p3        , kNN  , hk_genes           ,      50,  2004, 0.4571568732686645
+sc_celseq2_5cl_p3        , kNN  , hk_genes           ,     100,  2004, 0.6114329067438288
+sc_celseq2_5cl_p3        , kNN  , hk_genes           ,     200,  2004, 0.6745701093569676
+sc_celseq2_5cl_p3        , kNN  , hk_genes           ,    2004,  2004, 0.943560606060606
+sc_celseq2_5cl_p3        , kNN  , union_cluster_genes,      50,   100, 0.983084655207186
+sc_celseq2_5cl_p3        , kNN  , union_cluster_genes,     100,   100, 0.993971055088702
+sc_celseq2_5cl_p3        , kNN  , union_cluster_genes,     100,   100, 0.993971055088702
+pbmc3k_celltypist_labels , kNN  , hvgs               ,      50,  1000, 0.347696375121041
+pbmc3k_celltypist_labels , kNN  , hvgs               ,     100,  1000, 0.4399069889609624
+pbmc3k_celltypist_labels , kNN  , hvgs               ,     200,  1000, 0.5498868506948303
+pbmc3k_celltypist_labels , kNN  , hvgs               ,    1000,  1000, 0.659874891393824
+pbmc3k_celltypist_labels , kNN  , non_hvgs           ,      50, 12714, 0.3247908524081798
+pbmc3k_celltypist_labels , kNN  , non_hvgs           ,     100, 12714, 0.3094839597717376
+pbmc3k_celltypist_labels , kNN  , non_hvgs           ,     200, 12714, 0.4250256751452401
+pbmc3k_celltypist_labels , kNN  , non_hvgs           ,   12714, 12714, 0.7234214496305071
+pbmc3k_celltypist_labels , kNN  , hk_genes           ,      50,  2057, 0.347261713930575
+pbmc3k_celltypist_labels , kNN  , hk_genes           ,     100,  2057, 0.4059487298342149
+pbmc3k_celltypist_labels , kNN  , hk_genes           ,     200,  2057, 0.4293539189885361
+pbmc3k_celltypist_labels , kNN  , hk_genes           ,    2057,  2057, 0.5691199240590866
+pbmc3k_celltypist_labels , kNN  , union_cluster_genes,      50,    96, 0.8214454299184254
+pbmc3k_celltypist_labels , kNN  , union_cluster_genes,      96,    96, 0.885823074457683
+sc_dropseq               , kNN  , hvgs               ,      50,  1000, 0.9582221645340582
+sc_dropseq               , kNN  , hvgs               ,     100,  1000, 0.9908304482850008
+sc_dropseq               , kNN  , hvgs               ,     200,  1000, 0.997835929693515
+sc_dropseq               , kNN  , hvgs               ,    1000,  1000, 1.0
+sc_dropseq               , kNN  , non_hvgs           ,      50, 14127, 0.6269762352391811
+sc_dropseq               , kNN  , non_hvgs           ,     100, 14127, 0.7545447634456284
+sc_dropseq               , kNN  , non_hvgs           ,     200, 14127, 0.9193465309669018
+sc_dropseq               , kNN  , non_hvgs           ,   14127, 14127, 0.9970238095238094
+sc_dropseq               , kNN  , hk_genes           ,      50,  1987, 0.6701322204260102
+sc_dropseq               , kNN  , hk_genes           ,     100,  1987, 0.8420526618687811
+sc_dropseq               , kNN  , hk_genes           ,     200,  1987, 0.940403503177174
+sc_dropseq               , kNN  , hk_genes           ,    1987,  1987, 0.9984126984126984
+sc_dropseq               , kNN  , union_cluster_genes,      50,    60, 0.9996825396825396
+sc_dropseq               , kNN  , union_cluster_genes,      60,    60, 1.0
+zheng_cd4                , kNN  , hvgs               ,      50,  1000, 0.3510668656919716
+zheng_cd4                , kNN  , hvgs               ,     100,  1000, 0.3876317175641429
+zheng_cd4                , kNN  , hvgs               ,     200,  1000, 0.4115966236376418
+zheng_cd4                , kNN  , hvgs               ,    1000,  1000, 0.5546607016539564
+zheng_cd4                , kNN  , non_hvgs           ,      50, 17693, 0.2758719969898653
+zheng_cd4                , kNN  , non_hvgs           ,     100, 17693, 0.2801709053623039
+zheng_cd4                , kNN  , non_hvgs           ,     200, 17693, 0.2969693299234194
+zheng_cd4                , kNN  , non_hvgs           ,   17693, 17693, 0.3847547757149755
+zheng_cd4                , kNN  , hk_genes           ,      50,  2063, 0.2903652018296827
+zheng_cd4                , kNN  , hk_genes           ,     100,  2063, 0.3165109984879035
+zheng_cd4                , kNN  , hk_genes           ,     200,  2063, 0.3387267591846845
+zheng_cd4                , kNN  , hk_genes           ,    2063,  2063, 0.3888408133488215
+zheng_cd4                , kNN  , union_cluster_genes,      50,    57, 0.5443507434736692
+zheng_cd4                , kNN  , union_cluster_genes,      57,    57, 0.5663798691718747

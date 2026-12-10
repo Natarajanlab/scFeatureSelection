@@ -1,0 +1,814 @@
+dataset,gene_class,budget,model,mean,sd
+sc_10x,hk_genes,whole class,DT,0.97499,0.0046478
+sc_10x,hvgs,whole class,DT,0.96661,0.0039711
+sc_10x,non_hvgs,whole class,DT,0.96647,0.0097913
+sc_10x,union_cluster_genes,whole class,DT,0.96998,0.0039966
+sc_10x,hk_genes,whole class,ET,0.99988,9.3376e-05
+sc_10x,hvgs,whole class,ET,0.99983,7.3944e-05
+sc_10x,non_hvgs,whole class,ET,0.99996,8.7784e-05
+sc_10x,union_cluster_genes,whole class,ET,0.99981,1.8486e-05
+sc_10x,hk_genes,whole class,LR,1.0,0.0
+sc_10x,hvgs,whole class,LR,0.99097,2.2781e-16
+sc_10x,non_hvgs,whole class,LR,0.99898,1.1391e-16
+sc_10x,union_cluster_genes,whole class,LR,0.99981,3.4172e-16
+sc_10x,hk_genes,whole class,MLP,0.99999,4.0718e-05
+sc_10x,hvgs,whole class,MLP,0.99524,0.0047602
+sc_10x,non_hvgs,whole class,MLP,0.9994,0.0012454
+sc_10x,union_cluster_genes,whole class,MLP,0.99774,0.0022535
+sc_10x,hk_genes,1000,RF,0.99975,0.00011145
+sc_10x,hk_genes,100,RF,0.99915,0.00078699
+sc_10x,hk_genes,whole class,RF,0.99974,0.00010989
+sc_10x,hk_genes,10,RF,0.85774,0.096235
+sc_10x,hk_genes,200,RF,0.99941,0.00054281
+sc_10x,hk_genes,20,RF,0.96442,0.032789
+sc_10x,hk_genes,500,RF,0.99972,0.00026095
+sc_10x,hk_genes,50,RF,0.99496,0.0040621
+sc_10x,hvgs,100,RF,0.99956,0.00042052
+sc_10x,hvgs,whole class,RF,0.99979,9.2909e-05
+sc_10x,hvgs,10,RF,0.94933,0.058488
+sc_10x,hvgs,200,RF,0.99975,0.00014621
+sc_10x,hvgs,20,RF,0.98855,0.021637
+sc_10x,hvgs,500,RF,0.99983,8.3257e-05
+sc_10x,hvgs,50,RF,0.99929,0.0010284
+sc_10x,non_hvgs,1000,RF,0.9998,0.0001807
+sc_10x,non_hvgs,100,RF,0.99635,0.0051561
+sc_10x,non_hvgs,whole class,RF,0.99992,6.0596e-05
+sc_10x,non_hvgs,10,RF,0.74593,0.099154
+sc_10x,non_hvgs,200,RF,0.99891,0.00090803
+sc_10x,non_hvgs,20,RF,0.89382,0.054437
+sc_10x,non_hvgs,500,RF,0.99959,0.00050648
+sc_10x,non_hvgs,50,RF,0.9811,0.014735
+sc_10x,union_cluster_genes,whole class,RF,0.99951,8.5853e-05
+sc_10x,union_cluster_genes,10,RF,0.99924,0.00051142
+sc_10x,union_cluster_genes,20,RF,0.99948,0.00040733
+sc_10x,union_cluster_genes,50,RF,0.99949,0.00016993
+sc_10x,hk_genes,1000,Ridge,0.9963,0.0033773
+sc_10x,hk_genes,100,Ridge,0.99811,0.0038296
+sc_10x,hk_genes,whole class,Ridge,0.99975,1.1391e-16
+sc_10x,hk_genes,10,Ridge,0.85996,0.083711
+sc_10x,hk_genes,200,Ridge,0.99871,0.0028255
+sc_10x,hk_genes,20,Ridge,0.96775,0.030215
+sc_10x,hk_genes,500,Ridge,0.99262,0.0061234
+sc_10x,hk_genes,50,Ridge,0.9945,0.0067882
+sc_10x,hvgs,100,Ridge,0.99933,0.00085237
+sc_10x,hvgs,whole class,Ridge,0.99304,0.0
+sc_10x,hvgs,10,Ridge,0.93222,0.063527
+sc_10x,hvgs,200,Ridge,0.99895,0.0016646
+sc_10x,hvgs,20,Ridge,0.97656,0.029356
+sc_10x,hvgs,500,Ridge,0.99047,0.0082975
+sc_10x,hvgs,50,Ridge,0.99646,0.0064763
+sc_10x,non_hvgs,1000,Ridge,0.99462,0.0037419
+sc_10x,non_hvgs,100,Ridge,0.99685,0.0040541
+sc_10x,non_hvgs,whole class,Ridge,1.0,0.0
+sc_10x,non_hvgs,10,Ridge,0.78083,0.084765
+sc_10x,non_hvgs,200,Ridge,0.99892,0.0014021
+sc_10x,non_hvgs,20,Ridge,0.91409,0.044763
+sc_10x,non_hvgs,500,Ridge,0.99413,0.0051962
+sc_10x,non_hvgs,50,Ridge,0.98708,0.0086919
+sc_10x,union_cluster_genes,whole class,Ridge,0.99992,1.1391e-16
+sc_10x,union_cluster_genes,10,Ridge,0.99892,0.0012477
+sc_10x,union_cluster_genes,20,Ridge,0.99898,0.0012415
+sc_10x,union_cluster_genes,50,Ridge,0.99981,0.00013804
+sc_10x,hk_genes,whole class,SVM,1.0,0.0
+sc_10x,hvgs,whole class,SVM,1.0,0.0
+sc_10x,non_hvgs,whole class,SVM,1.0,0.0
+sc_10x,union_cluster_genes,whole class,SVM,0.99978,3.4172e-16
+sc_10x,hk_genes,whole class,XGB,0.99683,0.00059779
+sc_10x,hvgs,whole class,XGB,0.99971,9.697e-05
+sc_10x,non_hvgs,whole class,XGB,0.99993,0.00011458
+sc_10x,union_cluster_genes,whole class,XGB,0.99968,7.6543e-05
+sc_10x_5cl,hk_genes,whole class,DT,0.89742,0.0075543
+sc_10x_5cl,hvgs,whole class,DT,0.96276,0.004559
+sc_10x_5cl,non_hvgs,whole class,DT,0.95261,0.0067738
+sc_10x_5cl,union_cluster_genes,whole class,DT,0.96722,0.002082
+sc_10x_5cl,hk_genes,whole class,ET,0.99879,0.00025638
+sc_10x_5cl,hvgs,whole class,ET,0.99979,0.00012925
+sc_10x_5cl,non_hvgs,whole class,ET,0.9995,0.00014899
+sc_10x_5cl,union_cluster_genes,whole class,ET,0.99987,3.8925e-05
+sc_10x_5cl,hk_genes,whole class,LR,0.99955,1.1391e-16
+sc_10x_5cl,hvgs,whole class,LR,0.99849,2.2781e-16
+sc_10x_5cl,non_hvgs,whole class,LR,0.99998,2.2781e-16
+sc_10x_5cl,union_cluster_genes,whole class,LR,0.99795,3.4172e-16
+sc_10x_5cl,hk_genes,whole class,MLP,0.99958,0.00050522
+sc_10x_5cl,hvgs,whole class,MLP,0.99903,0.00047591
+sc_10x_5cl,non_hvgs,whole class,MLP,0.99824,0.0010443
+sc_10x_5cl,union_cluster_genes,whole class,MLP,0.99604,0.00059018
+sc_10x_5cl,hk_genes,1000,RF,0.99849,0.00056777
+sc_10x_5cl,hk_genes,100,RF,0.98324,0.010761
+sc_10x_5cl,hk_genes,whole class,RF,0.99855,0.00034301
+sc_10x_5cl,hk_genes,10,RF,0.59238,0.13306
+sc_10x_5cl,hk_genes,200,RF,0.99564,0.0021888
+sc_10x_5cl,hk_genes,20,RF,0.78046,0.084262
+sc_10x_5cl,hk_genes,500,RF,0.9982,0.00064531
+sc_10x_5cl,hk_genes,50,RF,0.947,0.038197
+sc_10x_5cl,hvgs,100,RF,0.99859,0.0010462
+sc_10x_5cl,hvgs,whole class,RF,0.99982,8.0585e-05
+sc_10x_5cl,hvgs,10,RF,0.74378,0.086369
+sc_10x_5cl,hvgs,200,RF,0.99908,0.00063401
+sc_10x_5cl,hvgs,20,RF,0.93128,0.033245
+sc_10x_5cl,hvgs,500,RF,0.99972,0.00014161
+sc_10x_5cl,hvgs,50,RF,0.99576,0.0023661
+sc_10x_5cl,non_hvgs,1000,RF,0.99852,0.00073086
+sc_10x_5cl,non_hvgs,100,RF,0.9535,0.024039
+sc_10x_5cl,non_hvgs,whole class,RF,0.99955,0.00018428
+sc_10x_5cl,non_hvgs,10,RF,0.4165,0.045751
+sc_10x_5cl,non_hvgs,200,RF,0.98497,0.0086432
+sc_10x_5cl,non_hvgs,20,RF,0.63745,0.088484
+sc_10x_5cl,non_hvgs,500,RF,0.99668,0.0016469
+sc_10x_5cl,non_hvgs,50,RF,0.86927,0.055767
+sc_10x_5cl,union_cluster_genes,whole class,RF,0.99979,6.2423e-05
+sc_10x_5cl,union_cluster_genes,10,RF,0.98533,0.0094569
+sc_10x_5cl,union_cluster_genes,20,RF,0.99768,0.0018763
+sc_10x_5cl,union_cluster_genes,50,RF,0.99969,0.00011925
+sc_10x_5cl,hk_genes,1000,Ridge,0.99823,0.00067201
+sc_10x_5cl,hk_genes,100,Ridge,0.9899,0.0054973
+sc_10x_5cl,hk_genes,whole class,Ridge,0.98668,0.0
+sc_10x_5cl,hk_genes,10,Ridge,0.60625,0.10106
+sc_10x_5cl,hk_genes,200,Ridge,0.99767,0.00098027
+sc_10x_5cl,hk_genes,20,Ridge,0.77734,0.062753
+sc_10x_5cl,hk_genes,500,Ridge,0.99848,0.00048113
+sc_10x_5cl,hk_genes,50,Ridge,0.9513,0.030343
+sc_10x_5cl,hvgs,100,Ridge,0.99696,0.0012607
+sc_10x_5cl,hvgs,whole class,Ridge,0.9989,1.1391e-16
+sc_10x_5cl,hvgs,10,Ridge,0.73735,0.080894
+sc_10x_5cl,hvgs,200,Ridge,0.99846,0.00064664
+sc_10x_5cl,hvgs,20,Ridge,0.89918,0.043508
+sc_10x_5cl,hvgs,500,Ridge,0.99894,0.00057014
+sc_10x_5cl,hvgs,50,Ridge,0.98921,0.0058458
+sc_10x_5cl,non_hvgs,1000,Ridge,0.99708,0.0010962
+sc_10x_5cl,non_hvgs,100,Ridge,0.96746,0.012284
+sc_10x_5cl,non_hvgs,whole class,Ridge,0.9996,0.0
+sc_10x_5cl,non_hvgs,10,Ridge,0.50282,0.041377
+sc_10x_5cl,non_hvgs,200,Ridge,0.99183,0.0032073
+sc_10x_5cl,non_hvgs,20,Ridge,0.67845,0.068388
+sc_10x_5cl,non_hvgs,500,Ridge,0.99737,0.00082431
+sc_10x_5cl,non_hvgs,50,Ridge,0.88223,0.042414
+sc_10x_5cl,union_cluster_genes,whole class,Ridge,0.99897,0.0
+sc_10x_5cl,union_cluster_genes,10,Ridge,0.96574,0.018046
+sc_10x_5cl,union_cluster_genes,20,Ridge,0.99335,0.0062482
+sc_10x_5cl,union_cluster_genes,50,Ridge,0.99865,0.00046613
+sc_10x_5cl,hk_genes,whole class,SVM,0.99968,2.2781e-16
+sc_10x_5cl,hvgs,whole class,SVM,0.99981,1.2714e-05
+sc_10x_5cl,non_hvgs,whole class,SVM,0.99975,0.0
+sc_10x_5cl,union_cluster_genes,whole class,SVM,0.99764,2.9223e-05
+sc_10x_5cl,hk_genes,whole class,XGB,0.99933,8.2278e-05
+sc_10x_5cl,hvgs,whole class,XGB,0.99979,1.6777e-05
+sc_10x_5cl,non_hvgs,whole class,XGB,0.9998,3.5861e-05
+sc_10x_5cl,union_cluster_genes,whole class,XGB,0.99977,4.4254e-05
+sc_celseq2,hk_genes,whole class,DT,0.87393,0.031464
+sc_celseq2,hvgs,whole class,DT,0.92546,0.036352
+sc_celseq2,non_hvgs,whole class,DT,0.87955,0.031931
+sc_celseq2,union_cluster_genes,whole class,DT,0.93749,0.02636
+sc_celseq2,hk_genes,whole class,ET,0.99991,0.00029905
+sc_celseq2,hvgs,whole class,ET,1.0,0.0
+sc_celseq2,non_hvgs,whole class,ET,0.99997,0.00013503
+sc_celseq2,union_cluster_genes,whole class,ET,1.0,0.0
+sc_celseq2,hk_genes,whole class,LR,1.0,0.0
+sc_celseq2,hvgs,whole class,LR,1.0,0.0
+sc_celseq2,non_hvgs,whole class,LR,1.0,0.0
+sc_celseq2,union_cluster_genes,whole class,LR,1.0,0.0
+sc_celseq2,hk_genes,whole class,MLP,0.98867,0.012548
+sc_celseq2,hvgs,whole class,MLP,0.99284,0.011237
+sc_celseq2,non_hvgs,whole class,MLP,0.99839,0.0041261
+sc_celseq2,union_cluster_genes,whole class,MLP,0.99236,0.012601
+sc_celseq2,hk_genes,1000,RF,0.99969,0.00054444
+sc_celseq2,hk_genes,100,RF,0.97494,0.020589
+sc_celseq2,hk_genes,whole class,RF,0.99982,0.00059971
+sc_celseq2,hk_genes,10,RF,0.65058,0.11465
+sc_celseq2,hk_genes,200,RF,0.99176,0.0079718
+sc_celseq2,hk_genes,20,RF,0.77156,0.11307
+sc_celseq2,hk_genes,500,RF,0.99837,0.0024594
+sc_celseq2,hk_genes,50,RF,0.92457,0.055809
+sc_celseq2,hvgs,100,RF,0.99532,0.0066837
+sc_celseq2,hvgs,whole class,RF,1.0,0.0
+sc_celseq2,hvgs,10,RF,0.74134,0.15198
+sc_celseq2,hvgs,200,RF,0.99875,0.0018381
+sc_celseq2,hvgs,20,RF,0.89293,0.096229
+sc_celseq2,hvgs,500,RF,1.0,0.0
+sc_celseq2,hvgs,50,RF,0.97912,0.021871
+sc_celseq2,non_hvgs,1000,RF,0.99287,0.0054404
+sc_celseq2,non_hvgs,100,RF,0.83912,0.056882
+sc_celseq2,non_hvgs,whole class,RF,1.0,0.0
+sc_celseq2,non_hvgs,10,RF,0.45763,0.094522
+sc_celseq2,non_hvgs,200,RF,0.91679,0.04827
+sc_celseq2,non_hvgs,20,RF,0.55733,0.1071
+sc_celseq2,non_hvgs,500,RF,0.97614,0.017611
+sc_celseq2,non_hvgs,50,RF,0.72467,0.11271
+sc_celseq2,union_cluster_genes,whole class,RF,1.0,0.0
+sc_celseq2,union_cluster_genes,10,RF,0.99613,0.0048121
+sc_celseq2,union_cluster_genes,20,RF,1.0,0.0
+sc_celseq2,union_cluster_genes,50,RF,1.0,0.0
+sc_celseq2,hk_genes,1000,Ridge,0.99458,0.0046517
+sc_celseq2,hk_genes,100,Ridge,0.93777,0.040746
+sc_celseq2,hk_genes,whole class,Ridge,1.0,0.0
+sc_celseq2,hk_genes,10,Ridge,0.69319,0.087212
+sc_celseq2,hk_genes,200,Ridge,0.81305,0.052098
+sc_celseq2,hk_genes,20,Ridge,0.80796,0.078082
+sc_celseq2,hk_genes,500,Ridge,0.95781,0.018198
+sc_celseq2,hk_genes,50,Ridge,0.93681,0.039436
+sc_celseq2,hvgs,100,Ridge,0.92777,0.040127
+sc_celseq2,hvgs,whole class,Ridge,0.96243,1.1391e-16
+sc_celseq2,hvgs,10,Ridge,0.74879,0.15559
+sc_celseq2,hvgs,200,Ridge,0.81448,0.055
+sc_celseq2,hvgs,20,Ridge,0.8604,0.10126
+sc_celseq2,hvgs,500,Ridge,0.92959,0.036146
+sc_celseq2,hvgs,50,Ridge,0.9329,0.040213
+sc_celseq2,non_hvgs,1000,Ridge,0.94531,0.03369
+sc_celseq2,non_hvgs,100,Ridge,0.7986,0.075662
+sc_celseq2,non_hvgs,whole class,Ridge,1.0,0.0
+sc_celseq2,non_hvgs,10,Ridge,0.5064,0.10191
+sc_celseq2,non_hvgs,200,Ridge,0.82109,0.060697
+sc_celseq2,non_hvgs,20,Ridge,0.58305,0.12339
+sc_celseq2,non_hvgs,500,Ridge,0.81564,0.05846
+sc_celseq2,non_hvgs,50,Ridge,0.74079,0.12368
+sc_celseq2,union_cluster_genes,whole class,Ridge,0.99742,2.2781e-16
+sc_celseq2,union_cluster_genes,10,Ridge,0.99656,0.0053134
+sc_celseq2,union_cluster_genes,20,Ridge,0.99929,0.0018792
+sc_celseq2,union_cluster_genes,50,Ridge,0.99917,0.001144
+sc_celseq2,hk_genes,whole class,SVM,1.0,0.0
+sc_celseq2,hvgs,whole class,SVM,1.0,0.0
+sc_celseq2,non_hvgs,whole class,SVM,1.0,0.0
+sc_celseq2,union_cluster_genes,whole class,SVM,1.0,0.0
+sc_celseq2,hk_genes,whole class,XGB,1.0,0.0
+sc_celseq2,hvgs,whole class,XGB,0.99933,0.00027403
+sc_celseq2,non_hvgs,whole class,XGB,1.0,0.0
+sc_celseq2,union_cluster_genes,whole class,XGB,0.99937,0.0003118
+sc_celseq2_5cl_p3,hk_genes,whole class,DT,0.65025,0.031131
+sc_celseq2_5cl_p3,hvgs,whole class,DT,0.87659,0.034701
+sc_celseq2_5cl_p3,non_hvgs,whole class,DT,0.75033,0.041194
+sc_celseq2_5cl_p3,union_cluster_genes,whole class,DT,0.88191,0.028147
+sc_celseq2_5cl_p3,hk_genes,whole class,ET,0.95499,0.015265
+sc_celseq2_5cl_p3,hvgs,whole class,ET,0.99373,0.0031447
+sc_celseq2_5cl_p3,non_hvgs,whole class,ET,0.98512,0.0068247
+sc_celseq2_5cl_p3,union_cluster_genes,whole class,ET,0.99161,0.0020781
+sc_celseq2_5cl_p3,hk_genes,whole class,LR,0.99917,1.1391e-16
+sc_celseq2_5cl_p3,hvgs,whole class,LR,0.96415,1.1391e-16
+sc_celseq2_5cl_p3,non_hvgs,whole class,LR,0.99208,3.4172e-16
+sc_celseq2_5cl_p3,union_cluster_genes,whole class,LR,0.92898,1.1391e-16
+sc_celseq2_5cl_p3,hk_genes,whole class,MLP,0.97527,0.022864
+sc_celseq2_5cl_p3,hvgs,whole class,MLP,0.98061,0.010983
+sc_celseq2_5cl_p3,non_hvgs,whole class,MLP,0.97581,0.025839
+sc_celseq2_5cl_p3,union_cluster_genes,whole class,MLP,0.95304,0.02483
+sc_celseq2_5cl_p3,hk_genes,1000,RF,0.95332,0.020696
+sc_celseq2_5cl_p3,hk_genes,100,RF,0.83537,0.05041
+sc_celseq2_5cl_p3,hk_genes,whole class,RF,0.97221,0.010968
+sc_celseq2_5cl_p3,hk_genes,10,RF,0.41576,0.082201
+sc_celseq2_5cl_p3,hk_genes,200,RF,0.89664,0.031323
+sc_celseq2_5cl_p3,hk_genes,20,RF,0.54618,0.10088
+sc_celseq2_5cl_p3,hk_genes,500,RF,0.93423,0.023751
+sc_celseq2_5cl_p3,hk_genes,50,RF,0.70426,0.081205
+sc_celseq2_5cl_p3,hvgs,1000,RF,0.99285,0.0023494
+sc_celseq2_5cl_p3,hvgs,100,RF,0.97943,0.026771
+sc_celseq2_5cl_p3,hvgs,whole class,RF,0.99285,0.0023494
+sc_celseq2_5cl_p3,hvgs,10,RF,0.64427,0.12841
+sc_celseq2_5cl_p3,hvgs,200,RF,0.98932,0.007159
+sc_celseq2_5cl_p3,hvgs,20,RF,0.81168,0.081886
+sc_celseq2_5cl_p3,hvgs,500,RF,0.99252,0.0027593
+sc_celseq2_5cl_p3,hvgs,50,RF,0.94929,0.032837
+sc_celseq2_5cl_p3,non_hvgs,1000,RF,0.94997,0.024182
+sc_celseq2_5cl_p3,non_hvgs,100,RF,0.77258,0.046669
+sc_celseq2_5cl_p3,non_hvgs,whole class,RF,0.9879,0.005977
+sc_celseq2_5cl_p3,non_hvgs,10,RF,0.33437,0.07975
+sc_celseq2_5cl_p3,non_hvgs,200,RF,0.85183,0.040829
+sc_celseq2_5cl_p3,non_hvgs,20,RF,0.45682,0.083653
+sc_celseq2_5cl_p3,non_hvgs,500,RF,0.92048,0.025024
+sc_celseq2_5cl_p3,non_hvgs,50,RF,0.64334,0.069711
+sc_celseq2_5cl_p3,union_cluster_genes,whole class,RF,0.99053,0.0034929
+sc_celseq2_5cl_p3,union_cluster_genes,10,RF,0.95696,0.036898
+sc_celseq2_5cl_p3,union_cluster_genes,20,RF,0.98252,0.012988
+sc_celseq2_5cl_p3,union_cluster_genes,50,RF,0.98995,0.0037074
+sc_celseq2_5cl_p3,hk_genes,1000,Ridge,0.97197,0.017195
+sc_celseq2_5cl_p3,hk_genes,100,Ridge,0.81099,0.076635
+sc_celseq2_5cl_p3,hk_genes,whole class,Ridge,0.99363,3.4172e-16
+sc_celseq2_5cl_p3,hk_genes,10,Ridge,0.45039,0.084419
+sc_celseq2_5cl_p3,hk_genes,200,Ridge,0.72044,0.072696
+sc_celseq2_5cl_p3,hk_genes,20,Ridge,0.56705,0.10191
+sc_celseq2_5cl_p3,hk_genes,500,Ridge,0.91623,0.038005
+sc_celseq2_5cl_p3,hk_genes,50,Ridge,0.73712,0.099543
+sc_celseq2_5cl_p3,hvgs,1000,Ridge,0.99075,2.2781e-16
+sc_celseq2_5cl_p3,hvgs,100,Ridge,0.9248,0.053323
+sc_celseq2_5cl_p3,hvgs,whole class,Ridge,0.99075,2.2781e-16
+sc_celseq2_5cl_p3,hvgs,10,Ridge,0.6547,0.08494
+sc_celseq2_5cl_p3,hvgs,200,Ridge,0.82123,0.058255
+sc_celseq2_5cl_p3,hvgs,20,Ridge,0.7615,0.074618
+sc_celseq2_5cl_p3,hvgs,500,Ridge,0.94459,0.028412
+sc_celseq2_5cl_p3,hvgs,50,Ridge,0.87513,0.0784
+sc_celseq2_5cl_p3,non_hvgs,1000,Ridge,0.95635,0.021897
+sc_celseq2_5cl_p3,non_hvgs,100,Ridge,0.69071,0.076448
+sc_celseq2_5cl_p3,non_hvgs,whole class,Ridge,0.99208,3.4172e-16
+sc_celseq2_5cl_p3,non_hvgs,10,Ridge,0.40412,0.077903
+sc_celseq2_5cl_p3,non_hvgs,200,Ridge,0.67328,0.10051
+sc_celseq2_5cl_p3,non_hvgs,20,Ridge,0.49455,0.084568
+sc_celseq2_5cl_p3,non_hvgs,500,Ridge,0.85716,0.045166
+sc_celseq2_5cl_p3,non_hvgs,50,Ridge,0.64599,0.070907
+sc_celseq2_5cl_p3,union_cluster_genes,whole class,Ridge,0.91905,0.0
+sc_celseq2_5cl_p3,union_cluster_genes,10,Ridge,0.90255,0.048454
+sc_celseq2_5cl_p3,union_cluster_genes,20,Ridge,0.94141,0.036527
+sc_celseq2_5cl_p3,union_cluster_genes,50,Ridge,0.96404,0.019341
+sc_celseq2_5cl_p3,hk_genes,whole class,SVM,0.99408,3.4172e-16
+sc_celseq2_5cl_p3,hvgs,whole class,SVM,0.95979,0.0
+sc_celseq2_5cl_p3,non_hvgs,whole class,SVM,0.99208,3.4172e-16
+sc_celseq2_5cl_p3,union_cluster_genes,whole class,SVM,0.93044,0.0030721
+sc_celseq2_5cl_p3,hk_genes,whole class,XGB,0.98352,0.0035876
+sc_celseq2_5cl_p3,hvgs,whole class,XGB,0.99089,0.0023696
+sc_celseq2_5cl_p3,non_hvgs,whole class,XGB,0.9854,0.0044723
+sc_celseq2_5cl_p3,union_cluster_genes,whole class,XGB,0.98995,0.0012563
+sc_dropseq,hk_genes,whole class,DT,0.81154,0.021159
+sc_dropseq,hvgs,whole class,DT,0.88895,0.016562
+sc_dropseq,non_hvgs,whole class,DT,0.75016,0.043269
+sc_dropseq,union_cluster_genes,whole class,DT,0.87879,0.016562
+sc_dropseq,hk_genes,whole class,ET,0.97882,0.0060309
+sc_dropseq,hvgs,whole class,ET,1.0,0.0
+sc_dropseq,non_hvgs,whole class,ET,0.98627,0.006016
+sc_dropseq,union_cluster_genes,whole class,ET,0.99952,0.00074629
+sc_dropseq,hk_genes,whole class,LR,0.99702,1.1391e-16
+sc_dropseq,hvgs,whole class,LR,1.0,0.0
+sc_dropseq,non_hvgs,whole class,LR,1.0,0.0
+sc_dropseq,union_cluster_genes,whole class,LR,0.99532,2.2781e-16
+sc_dropseq,hk_genes,whole class,MLP,0.97522,0.025275
+sc_dropseq,hvgs,whole class,MLP,0.97718,0.034182
+sc_dropseq,non_hvgs,whole class,MLP,0.97739,0.036049
+sc_dropseq,union_cluster_genes,whole class,MLP,0.98421,0.020705
+sc_dropseq,hk_genes,1000,RF,0.97814,0.0074861
+sc_dropseq,hk_genes,100,RF,0.91372,0.03957
+sc_dropseq,hk_genes,whole class,RF,0.98252,0.0042471
+sc_dropseq,hk_genes,10,RF,0.60786,0.1255
+sc_dropseq,hk_genes,200,RF,0.94059,0.021678
+sc_dropseq,hk_genes,20,RF,0.72249,0.10221
+sc_dropseq,hk_genes,500,RF,0.97014,0.011792
+sc_dropseq,hk_genes,50,RF,0.85773,0.065707
+sc_dropseq,hvgs,100,RF,0.99337,0.0065047
+sc_dropseq,hvgs,whole class,RF,0.99945,0.0011151
+sc_dropseq,hvgs,10,RF,0.76752,0.10769
+sc_dropseq,hvgs,200,RF,0.99707,0.0041005
+sc_dropseq,hvgs,20,RF,0.90745,0.050497
+sc_dropseq,hvgs,500,RF,0.99905,0.0023301
+sc_dropseq,hvgs,50,RF,0.97984,0.020885
+sc_dropseq,non_hvgs,1000,RF,0.96512,0.016417
+sc_dropseq,non_hvgs,100,RF,0.85129,0.070003
+sc_dropseq,non_hvgs,whole class,RF,0.98522,0.00388
+sc_dropseq,non_hvgs,10,RF,0.49367,0.11426
+sc_dropseq,non_hvgs,200,RF,0.90663,0.032148
+sc_dropseq,non_hvgs,20,RF,0.61985,0.10415
+sc_dropseq,non_hvgs,500,RF,0.95243,0.01712
+sc_dropseq,non_hvgs,50,RF,0.77165,0.081436
+sc_dropseq,union_cluster_genes,whole class,RF,0.99885,0.0016398
+sc_dropseq,union_cluster_genes,10,RF,0.98573,0.013986
+sc_dropseq,union_cluster_genes,20,RF,0.99032,0.0087912
+sc_dropseq,union_cluster_genes,50,RF,0.99659,0.0034613
+sc_dropseq,hk_genes,1000,Ridge,0.99561,0.0044949
+sc_dropseq,hk_genes,100,Ridge,0.90111,0.04378
+sc_dropseq,hk_genes,whole class,Ridge,0.99841,3.4172e-16
+sc_dropseq,hk_genes,10,Ridge,0.67654,0.12281
+sc_dropseq,hk_genes,200,Ridge,0.7949,0.074061
+sc_dropseq,hk_genes,20,Ridge,0.80552,0.099768
+sc_dropseq,hk_genes,500,Ridge,0.97485,0.017597
+sc_dropseq,hk_genes,50,Ridge,0.91069,0.052255
+sc_dropseq,hvgs,100,Ridge,0.93389,0.030828
+sc_dropseq,hvgs,whole class,Ridge,0.99635,2.2781e-16
+sc_dropseq,hvgs,10,Ridge,0.79128,0.074402
+sc_dropseq,hvgs,200,Ridge,0.82848,0.06391
+sc_dropseq,hvgs,20,Ridge,0.89776,0.073557
+sc_dropseq,hvgs,500,Ridge,0.97902,0.013779
+sc_dropseq,hvgs,50,Ridge,0.9471,0.039558
+sc_dropseq,non_hvgs,1000,Ridge,0.98719,0.0092722
+sc_dropseq,non_hvgs,100,Ridge,0.81946,0.066528
+sc_dropseq,non_hvgs,whole class,Ridge,1.0,0.0
+sc_dropseq,non_hvgs,10,Ridge,0.56803,0.107
+sc_dropseq,non_hvgs,200,Ridge,0.76761,0.062169
+sc_dropseq,non_hvgs,20,Ridge,0.69255,0.093074
+sc_dropseq,non_hvgs,500,Ridge,0.94701,0.030176
+sc_dropseq,non_hvgs,50,Ridge,0.78977,0.078494
+sc_dropseq,union_cluster_genes,whole class,Ridge,0.99286,1.1391e-16
+sc_dropseq,union_cluster_genes,10,Ridge,0.9957,0.0039901
+sc_dropseq,union_cluster_genes,20,Ridge,0.99545,0.0035758
+sc_dropseq,union_cluster_genes,50,Ridge,0.99469,0.002437
+sc_dropseq,hk_genes,whole class,SVM,0.99702,1.1391e-16
+sc_dropseq,hvgs,whole class,SVM,1.0,0.0
+sc_dropseq,non_hvgs,whole class,SVM,1.0,0.0
+sc_dropseq,union_cluster_genes,whole class,SVM,0.98676,1.1391e-16
+sc_dropseq,hk_genes,whole class,XGB,0.99494,0.0019899
+sc_dropseq,hvgs,whole class,XGB,0.99618,0.0012949
+sc_dropseq,non_hvgs,whole class,XGB,0.99054,0.0018527
+sc_dropseq,union_cluster_genes,whole class,XGB,0.99357,0.002463
+zheng_cd4,hk_genes,whole class,DT,0.42673,0.00158
+zheng_cd4,hvgs,whole class,DT,0.45756,0.0017306
+zheng_cd4,non_hvgs,whole class,DT,0.40756,0.0019815
+zheng_cd4,union_cluster_genes,whole class,DT,0.44768,0.0015454
+zheng_cd4,hk_genes,whole class,ET,0.68766,0.003574
+zheng_cd4,hvgs,whole class,ET,0.75166,0.0021788
+zheng_cd4,non_hvgs,whole class,ET,0.67672,0.00315
+zheng_cd4,union_cluster_genes,whole class,ET,0.75648,0.0018915
+zheng_cd4,hk_genes,whole class,LR,0.83161,6.2568e-05
+zheng_cd4,hvgs,whole class,LR,0.80587,0.00013373
+zheng_cd4,non_hvgs,whole class,LR,0.81975,0.00030277
+zheng_cd4,union_cluster_genes,whole class,LR,0.78908,1.6892e-05
+zheng_cd4,hk_genes,whole class,MLP,0.84056,0.0019941
+zheng_cd4,hvgs,whole class,MLP,0.81682,0.00076657
+zheng_cd4,non_hvgs,whole class,MLP,0.86956,0.00080213
+zheng_cd4,union_cluster_genes,whole class,MLP,0.80133,0.0019735
+zheng_cd4,hk_genes,1000,RF,0.67692,0.016863
+zheng_cd4,hk_genes,100,RF,0.47907,0.058214
+zheng_cd4,hk_genes,whole class,RF,0.72094,0.0028906
+zheng_cd4,hk_genes,10,RF,0.31236,0.060403
+zheng_cd4,hk_genes,200,RF,0.54646,0.044791
+zheng_cd4,hk_genes,20,RF,0.32869,0.059376
+zheng_cd4,hk_genes,500,RF,0.63344,0.025128
+zheng_cd4,hk_genes,50,RF,0.38389,0.065926
+zheng_cd4,hvgs,100,RF,0.44042,0.078321
+zheng_cd4,hvgs,whole class,RF,0.75587,0.0016356
+zheng_cd4,hvgs,10,RF,0.29924,0.041112
+zheng_cd4,hvgs,200,RF,0.568,0.068826
+zheng_cd4,hvgs,20,RF,0.31902,0.041489
+zheng_cd4,hvgs,500,RF,0.69776,0.020762
+zheng_cd4,hvgs,50,RF,0.37901,0.052528
+zheng_cd4,non_hvgs,1000,RF,0.53066,0.033331
+zheng_cd4,non_hvgs,100,RF,0.29679,0.022032
+zheng_cd4,non_hvgs,whole class,RF,0.69488,0.0028021
+zheng_cd4,non_hvgs,10,RF,0.26041,0.013673
+zheng_cd4,non_hvgs,200,RF,0.34544,0.0507
+zheng_cd4,non_hvgs,20,RF,0.26692,0.014215
+zheng_cd4,non_hvgs,500,RF,0.45558,0.052229
+zheng_cd4,non_hvgs,50,RF,0.28654,0.024834
+zheng_cd4,union_cluster_genes,whole class,RF,0.75854,0.001881
+zheng_cd4,union_cluster_genes,10,RF,0.47521,0.070527
+zheng_cd4,union_cluster_genes,20,RF,0.62097,0.045611
+zheng_cd4,union_cluster_genes,50,RF,0.74418,0.01204
+zheng_cd4,hk_genes,1000,Ridge,0.75409,0.013268
+zheng_cd4,hk_genes,100,Ridge,0.5111,0.05355
+zheng_cd4,hk_genes,whole class,Ridge,0.81591,2.3659e-07
+zheng_cd4,hk_genes,10,Ridge,0.32815,0.071477
+zheng_cd4,hk_genes,200,Ridge,0.58515,0.039801
+zheng_cd4,hk_genes,20,Ridge,0.36716,0.069621
+zheng_cd4,hk_genes,500,Ridge,0.69191,0.020877
+zheng_cd4,hk_genes,50,Ridge,0.43459,0.059195
+zheng_cd4,hvgs,100,Ridge,0.48169,0.06851
+zheng_cd4,hvgs,whole class,Ridge,0.7739,1.2151e-07
+zheng_cd4,hvgs,10,Ridge,0.29949,0.042973
+zheng_cd4,hvgs,200,Ridge,0.57688,0.058254
+zheng_cd4,hvgs,20,Ridge,0.32169,0.04631
+zheng_cd4,hvgs,500,Ridge,0.70471,0.022224
+zheng_cd4,hvgs,50,Ridge,0.39898,0.061109
+zheng_cd4,non_hvgs,1000,Ridge,0.58885,0.031932
+zheng_cd4,non_hvgs,100,Ridge,0.34359,0.034747
+zheng_cd4,non_hvgs,whole class,Ridge,0.75345,2.9167e-07
+zheng_cd4,non_hvgs,10,Ridge,0.26116,0.014253
+zheng_cd4,non_hvgs,200,Ridge,0.40179,0.046716
+zheng_cd4,non_hvgs,20,Ridge,0.26976,0.015706
+zheng_cd4,non_hvgs,500,Ridge,0.50182,0.048473
+zheng_cd4,non_hvgs,50,Ridge,0.30843,0.035274
+zheng_cd4,union_cluster_genes,whole class,Ridge,0.76841,5.4959e-08
+zheng_cd4,union_cluster_genes,10,Ridge,0.53173,0.053751
+zheng_cd4,union_cluster_genes,20,Ridge,0.62085,0.042671
+zheng_cd4,union_cluster_genes,50,Ridge,0.75494,0.011319
+zheng_cd4,hk_genes,whole class,SVM,0.83022,3.2972e-06
+zheng_cd4,hvgs,whole class,SVM,0.79373,2.1416e-05
+zheng_cd4,non_hvgs,whole class,SVM,0.78998,9.766e-05
+zheng_cd4,union_cluster_genes,whole class,SVM,0.78402,5.8744e-07
+zheng_cd4,hk_genes,whole class,XGB,0.82969,0.0016757
+zheng_cd4,hvgs,whole class,XGB,0.82027,0.0012468
+zheng_cd4,non_hvgs,whole class,XGB,0.84969,0.00076811
+zheng_cd4,union_cluster_genes,whole class,XGB,0.80138,0.0012869
+zheng_selected,hk_genes,whole class,DT,0.70286,0.0024479
+zheng_selected,hvgs,whole class,DT,0.9434,0.0012527
+zheng_selected,non_hvgs,whole class,DT,0.83514,0.0026018
+zheng_selected,union_cluster_genes,whole class,DT,0.94038,0.0011497
+zheng_selected,hk_genes,whole class,ET,0.97683,0.00064106
+zheng_selected,hvgs,whole class,ET,0.99788,9.3191e-05
+zheng_selected,non_hvgs,whole class,ET,0.98817,0.0004296
+zheng_selected,union_cluster_genes,whole class,ET,0.99797,0.00010069
+zheng_selected,hk_genes,whole class,LR,0.99966,1.4513e-08
+zheng_selected,hvgs,whole class,LR,0.99911,2.752e-05
+zheng_selected,non_hvgs,whole class,LR,0.9999,0.0
+zheng_selected,union_cluster_genes,whole class,LR,0.99895,6.0867e-07
+zheng_selected,hk_genes,whole class,MLP,0.99966,2.3688e-05
+zheng_selected,hvgs,whole class,MLP,0.99897,6.9743e-05
+zheng_selected,non_hvgs,whole class,MLP,0.99988,1.2949e-05
+zheng_selected,union_cluster_genes,whole class,MLP,0.99893,6.2524e-05
+zheng_selected,hk_genes,1000,RF,0.96403,0.0064035
+zheng_selected,hk_genes,100,RF,0.70243,0.07424
+zheng_selected,hk_genes,whole class,RF,0.98252,0.00038209
+zheng_selected,hk_genes,10,RF,0.34047,0.069324
+zheng_selected,hk_genes,200,RF,0.81289,0.046283
+zheng_selected,hk_genes,20,RF,0.37729,0.076371
+zheng_selected,hk_genes,500,RF,0.92626,0.01516
+zheng_selected,hk_genes,50,RF,0.52644,0.098293
+zheng_selected,hvgs,100,RF,0.86057,0.056275
+zheng_selected,hvgs,whole class,RF,0.99774,0.00013783
+zheng_selected,hvgs,10,RF,0.42094,0.10155
+zheng_selected,hvgs,200,RF,0.95069,0.032697
+zheng_selected,hvgs,20,RF,0.53072,0.097679
+zheng_selected,hvgs,500,RF,0.99026,0.0063314
+zheng_selected,hvgs,50,RF,0.73347,0.092297
+zheng_selected,non_hvgs,1000,RF,0.87841,0.048274
+zheng_selected,non_hvgs,100,RF,0.43567,0.068061
+zheng_selected,non_hvgs,whole class,RF,0.98905,0.00031247
+zheng_selected,non_hvgs,10,RF,0.25489,0.058535
+zheng_selected,non_hvgs,200,RF,0.5876,0.086763
+zheng_selected,non_hvgs,20,RF,0.29955,0.066729
+zheng_selected,non_hvgs,500,RF,0.7695,0.068562
+zheng_selected,non_hvgs,50,RF,0.36231,0.055455
+zheng_selected,union_cluster_genes,100,RF,0.9966,0.00080251
+zheng_selected,union_cluster_genes,whole class,RF,0.99758,0.00011858
+zheng_selected,union_cluster_genes,10,RF,0.80473,0.047129
+zheng_selected,union_cluster_genes,20,RF,0.91885,0.031345
+zheng_selected,union_cluster_genes,50,RF,0.98224,0.012089
+zheng_selected,hk_genes,1000,Ridge,0.98403,0.0032056
+zheng_selected,hk_genes,100,Ridge,0.70034,0.062217
+zheng_selected,hk_genes,whole class,Ridge,0.99657,5.3105e-08
+zheng_selected,hk_genes,10,Ridge,0.35168,0.074074
+zheng_selected,hk_genes,200,Ridge,0.82487,0.041227
+zheng_selected,hk_genes,20,Ridge,0.4214,0.077465
+zheng_selected,hk_genes,500,Ridge,0.94478,0.011825
+zheng_selected,hk_genes,50,Ridge,0.55506,0.07346
+zheng_selected,hvgs,100,Ridge,0.83344,0.051547
+zheng_selected,hvgs,whole class,Ridge,0.99542,4.5059e-08
+zheng_selected,hvgs,10,Ridge,0.39818,0.085563
+zheng_selected,hvgs,200,Ridge,0.93179,0.034214
+zheng_selected,hvgs,20,Ridge,0.50128,0.085483
+zheng_selected,hvgs,500,Ridge,0.98026,0.010761
+zheng_selected,hvgs,50,Ridge,0.70375,0.083691
+zheng_selected,non_hvgs,1000,Ridge,0.8904,0.037097
+zheng_selected,non_hvgs,100,Ridge,0.4972,0.060698
+zheng_selected,non_hvgs,whole class,Ridge,0.98937,5.2116e-07
+zheng_selected,non_hvgs,10,Ridge,0.25147,0.048524
+zheng_selected,non_hvgs,200,Ridge,0.62772,0.063619
+zheng_selected,non_hvgs,20,Ridge,0.30036,0.062268
+zheng_selected,non_hvgs,500,Ridge,0.78366,0.051382
+zheng_selected,non_hvgs,50,Ridge,0.39735,0.056155
+zheng_selected,union_cluster_genes,100,Ridge,0.99328,0.002077
+zheng_selected,union_cluster_genes,whole class,Ridge,0.99546,2.6109e-08
+zheng_selected,union_cluster_genes,10,Ridge,0.75209,0.068595
+zheng_selected,union_cluster_genes,20,Ridge,0.88758,0.036668
+zheng_selected,union_cluster_genes,50,Ridge,0.96374,0.021268
+zheng_selected,hk_genes,whole class,SVM,0.99766,2.9801e-05
+zheng_selected,hvgs,whole class,SVM,0.99899,4.6871e-06
+zheng_selected,non_hvgs,whole class,SVM,0.99981,5.447e-07
+zheng_selected,union_cluster_genes,whole class,SVM,0.99887,9.5587e-07
+zheng_selected,hk_genes,whole class,XGB,0.99889,6.1676e-05
+zheng_selected,hvgs,whole class,XGB,0.99899,2.4116e-05
+zheng_selected,union_cluster_genes,whole class,XGB,0.99899,2.7684e-05
+zheng_cd4,hvgs,250,RF,0.5881708774094865,0.0615030724764848
+zheng_cd4,hvgs,250,Ridge,0.5379714782698832,0.037306763414656
+zheng_cd4,hk_genes,250,RF,0.5951955414378335,0.0320491051316061
+zheng_cd4,hk_genes,250,Ridge,0.5492231906375123,0.0313462973312816
+zheng_cd4,non_hvgs,250,RF,0.3562920984910867,0.0482318163121171
+zheng_cd4,non_hvgs,250,Ridge,0.372908489680218,0.0261868360579669
+sc_dropseq,hvgs,250,RF,0.99984126984127,0.0004761904761904
+sc_dropseq,hvgs,250,Ridge,0.9853777630419264,0.0136039685709523
+sc_dropseq,hk_genes,250,RF,0.9961456708586428,0.0030545732315946
+sc_dropseq,hk_genes,250,Ridge,0.943853357167019,0.0373743802934567
+sc_dropseq,non_hvgs,250,RF,0.9865235678252888,0.0104297120612305
+sc_dropseq,non_hvgs,250,Ridge,0.8627497301349425,0.05743867628563
+sc_celseq2,hvgs,250,RF,1.0,0.0
+sc_celseq2,hvgs,250,Ridge,0.9833532611838308,0.0170420308341093
+sc_celseq2,hk_genes,250,RF,0.9996998097285544,0.0007739159530488
+sc_celseq2,hk_genes,250,Ridge,0.9415477976549974,0.0320897689762578
+sc_celseq2,non_hvgs,250,RF,0.9708245282680886,0.0171033130577893
+sc_celseq2,non_hvgs,250,Ridge,0.7904664131815917,0.0536812001371405
+zheng_selected,hvgs,250,RF,0.9505205900538696,0.0349466014949573
+zheng_selected,hvgs,250,Ridge,0.9414927724807364,0.0323036206924614
+zheng_selected,hk_genes,250,RF,0.8648373723504484,0.0334907419033567
+zheng_selected,hk_genes,250,Ridge,0.8219064820915902,0.0343799637515122
+zheng_selected,non_hvgs,250,RF,0.6020258192004944,0.0722263375531284
+zheng_selected,non_hvgs,250,Ridge,0.6088910358393214,0.0436026011175448
+sc_10x_5cl,hvgs,250,RF,0.999659157852158,0.0003895631328759
+sc_10x_5cl,hvgs,250,Ridge,0.9998591654011209,0.0001000846938275
+sc_10x_5cl,hk_genes,250,RF,0.9989652868670668,0.0005131679581455
+sc_10x_5cl,hk_genes,250,Ridge,0.9995144367908532,0.0004113293926706
+sc_10x_5cl,non_hvgs,250,RF,0.9962805278356572,0.0031481078244816
+sc_10x_5cl,non_hvgs,250,Ridge,0.9969630322373116,0.0021567927151841
+sc_celseq2_5cl_p3,hvgs,250,RF,0.9910582768633768,0.0035368725321971
+sc_celseq2_5cl_p3,hvgs,250,Ridge,0.9354191705382257,0.0266764619791523
+sc_celseq2_5cl_p3,hk_genes,250,RF,0.9783000793477916,0.0155114793180057
+sc_celseq2_5cl_p3,hk_genes,250,Ridge,0.7582828053882605,0.0607304982009214
+sc_celseq2_5cl_p3,non_hvgs,250,RF,0.9452012933156274,0.0333411307731612
+sc_celseq2_5cl_p3,non_hvgs,250,Ridge,0.667829095634752,0.0592352169235037
+sc_10x,hvgs,250,RF,0.999847320586994,0.000106345648329
+sc_10x,hvgs,250,Ridge,0.9999235755609762,9.137538244359308e-05
+sc_10x,hk_genes,250,RF,0.9999378648064164,6.882549618659567e-05
+sc_10x,hk_genes,250,Ridge,0.9999254640127656,8.25349949464837e-05
+sc_10x,non_hvgs,250,RF,0.9997631974301032,0.0003407353590775
+sc_10x,non_hvgs,250,Ridge,0.9998013743588008,0.0003242999876379
+pbmc10k_celltypist_raw,hk_genes,10,RF,0.2826234479343201,0.0668339786871283
+pbmc10k_celltypist_raw,hk_genes,20,RF,0.4717780299295845,0.0951167023177166
+pbmc10k_celltypist_raw,hk_genes,50,RF,0.7443111388304938,0.0684177426948699
+pbmc10k_celltypist_raw,hk_genes,100,RF,0.8632484184111787,0.0333630041113975
+pbmc10k_celltypist_raw,hk_genes,200,RF,0.928905227793502,0.0166882820777256
+pbmc10k_celltypist_raw,hk_genes,250,RF,0.9408893358184444,0.0084327779790591
+pbmc10k_celltypist_raw,hk_genes,500,RF,0.9650422274239812,0.004558773853729
+pbmc10k_celltypist_raw,hk_genes,1000,RF,0.9740902256399556,0.0028753908768883
+pbmc10k_celltypist_raw,hvgs,10,RF,0.2946343753101293,0.0857015326406524
+pbmc10k_celltypist_raw,hvgs,20,RF,0.4609063797651774,0.1139569784980883
+pbmc10k_celltypist_raw,hvgs,50,RF,0.7484113435494886,0.1344637030432439
+pbmc10k_celltypist_raw,hvgs,100,RF,0.9359520881374416,0.0391161579795058
+pbmc10k_celltypist_raw,hvgs,200,RF,0.9787415672470456,0.0083956853441923
+pbmc10k_celltypist_raw,hvgs,250,RF,0.9832566649649296,0.0061105846514983
+pbmc10k_celltypist_raw,hvgs,500,RF,0.9925696407793736,0.0021405931148419
+pbmc10k_celltypist_raw,hvgs,1000,RF,0.99561306793542,0.000249712384178
+pbmc10k_celltypist_raw,non_hvgs,10,RF,0.1762717285965377,0.0451731147152817
+pbmc10k_celltypist_raw,non_hvgs,20,RF,0.2196266773597741,0.0634579012406826
+pbmc10k_celltypist_raw,non_hvgs,50,RF,0.3184044724725166,0.0863792884462243
+pbmc10k_celltypist_raw,non_hvgs,100,RF,0.5071694062983043,0.0965356031073408
+pbmc10k_celltypist_raw,non_hvgs,200,RF,0.7530491779631466,0.0939035827309567
+pbmc10k_celltypist_raw,non_hvgs,250,RF,0.8134372722546171,0.0588094560734102
+pbmc10k_celltypist_raw,non_hvgs,500,RF,0.9152242981837398,0.0345119891123918
+pbmc10k_celltypist_raw,non_hvgs,1000,RF,0.9599106739325228,0.0132619641158094
+pbmc10k_celltypist_raw,union_cluster_genes,10,RF,0.7094469616346832,0.1167327136544172
+pbmc10k_celltypist_raw,union_cluster_genes,20,RF,0.906209676192056,0.0481457548617497
+pbmc10k_celltypist_raw,union_cluster_genes,50,RF,0.9886138364946636,0.0050712894339835
+pbmc10k_celltypist_raw,union_cluster_genes,100,RF,0.994691328553732,0.0017792289215993
+pbmc10k_celltypist_raw,hk_genes,10,Ridge,0.2429856379040696,0.0359851953265999
+pbmc10k_celltypist_raw,hk_genes,20,Ridge,0.3404933552190854,0.053481113392383
+pbmc10k_celltypist_raw,hk_genes,50,Ridge,0.4941259732742876,0.0487041338986431
+pbmc10k_celltypist_raw,hk_genes,100,Ridge,0.6306305025473858,0.0455313228775053
+pbmc10k_celltypist_raw,hk_genes,200,Ridge,0.7829349815675555,0.0496647925942863
+pbmc10k_celltypist_raw,hk_genes,250,Ridge,0.8171855384547351,0.0352178051582732
+pbmc10k_celltypist_raw,hk_genes,500,Ridge,0.920729930461196,0.0132454945391356
+pbmc10k_celltypist_raw,hk_genes,1000,Ridge,0.967038321372994,0.0043541172890262
+pbmc10k_celltypist_raw,hvgs,10,Ridge,0.2925811878588916,0.0806576872035523
+pbmc10k_celltypist_raw,hvgs,20,Ridge,0.4479052668483438,0.0873055796481748
+pbmc10k_celltypist_raw,hvgs,50,Ridge,0.6978161372494088,0.0927639377016489
+pbmc10k_celltypist_raw,hvgs,100,Ridge,0.870133012026271,0.04373504238985
+pbmc10k_celltypist_raw,hvgs,200,Ridge,0.939852204090904,0.017725259061429
+pbmc10k_celltypist_raw,hvgs,250,Ridge,0.9546887440386308,0.017414808813605
+pbmc10k_celltypist_raw,hvgs,500,Ridge,0.97282235617959,0.0062959790139444
+pbmc10k_celltypist_raw,hvgs,1000,Ridge,0.9715218237225024,9.750636708508729e-07
+pbmc10k_celltypist_raw,non_hvgs,10,Ridge,0.1757640279098413,0.0430873106068395
+pbmc10k_celltypist_raw,non_hvgs,20,Ridge,0.2187310751255443,0.0542918698666068
+pbmc10k_celltypist_raw,non_hvgs,50,Ridge,0.3151326875745316,0.0602090926583304
+pbmc10k_celltypist_raw,non_hvgs,100,Ridge,0.4286803887502546,0.060150300792322
+pbmc10k_celltypist_raw,non_hvgs,200,Ridge,0.5940202797632245,0.0691418945835758
+pbmc10k_celltypist_raw,non_hvgs,250,Ridge,0.6412846710586873,0.0612785346092966
+pbmc10k_celltypist_raw,non_hvgs,500,Ridge,0.8013675223723356,0.0557184414571368
+pbmc10k_celltypist_raw,non_hvgs,1000,Ridge,0.8968144614291582,0.0350285981352779
+pbmc10k_celltypist_raw,union_cluster_genes,10,Ridge,0.6215121730598249,0.0878175049727357
+pbmc10k_celltypist_raw,union_cluster_genes,20,Ridge,0.8597139426203304,0.0507114656743152
+pbmc10k_celltypist_raw,union_cluster_genes,50,Ridge,0.977117329198783,0.009803652528867
+pbmc10k_celltypist_raw,union_cluster_genes,100,Ridge,0.992348672175696,0.0014645014472285
+pbmc3k_celltypist_raw,hk_genes,10,RF,0.2540270954053921,0.0348545216979842
+pbmc3k_celltypist_raw,hk_genes,20,RF,0.3078884179430226,0.0674651595778887
+pbmc3k_celltypist_raw,hk_genes,50,RF,0.5099745861515876,0.0806981294658791
+pbmc3k_celltypist_raw,hk_genes,100,RF,0.6280989264394345,0.069239828247468
+pbmc3k_celltypist_raw,hk_genes,200,RF,0.758817958581073,0.0565592810348983
+pbmc3k_celltypist_raw,hk_genes,250,RF,0.7665935693855621,0.0425870675927269
+pbmc3k_celltypist_raw,hk_genes,500,RF,0.8466149340846997,0.0366430338036595
+pbmc3k_celltypist_raw,hk_genes,1000,RF,0.9060973041830964,0.0138881702622965
+pbmc3k_celltypist_raw,hvgs,10,RF,0.258759876422288,0.0322424732837363
+pbmc3k_celltypist_raw,hvgs,20,RF,0.3678645986098455,0.1009702558831945
+pbmc3k_celltypist_raw,hvgs,50,RF,0.5490086277731887,0.1259286221411349
+pbmc3k_celltypist_raw,hvgs,100,RF,0.7315332852587684,0.1081502641405367
+pbmc3k_celltypist_raw,hvgs,200,RF,0.8581363496043846,0.0695772587401038
+pbmc3k_celltypist_raw,hvgs,250,RF,0.9086217098609924,0.0561205395930581
+pbmc3k_celltypist_raw,hvgs,500,RF,0.9748213336802222,0.0152597939706521
+pbmc3k_celltypist_raw,hvgs,1000,RF,0.9930017651132635,0.0033283765473133
+pbmc3k_celltypist_raw,non_hvgs,10,RF,0.2466288981902789,0.0381174952857481
+pbmc3k_celltypist_raw,non_hvgs,20,RF,0.2952394586403691,0.0500861399893873
+pbmc3k_celltypist_raw,non_hvgs,50,RF,0.3427698354531718,0.0581776219744514
+pbmc3k_celltypist_raw,non_hvgs,100,RF,0.5161883523778288,0.0963326980015345
+pbmc3k_celltypist_raw,non_hvgs,200,RF,0.6840284306981014,0.1021692856645593
+pbmc3k_celltypist_raw,non_hvgs,250,RF,0.7476761872540625,0.0607170905217645
+pbmc3k_celltypist_raw,non_hvgs,500,RF,0.8632574497617762,0.0485930549297193
+pbmc3k_celltypist_raw,non_hvgs,1000,RF,0.9439054405292276,0.0221693335351083
+pbmc3k_celltypist_raw,union_cluster_genes,10,RF,0.5986464769961387,0.1152676164205378
+pbmc3k_celltypist_raw,union_cluster_genes,20,RF,0.8054237651310052,0.1085832486021916
+pbmc3k_celltypist_raw,union_cluster_genes,50,RF,0.9722578511328048,0.0215331028407809
+pbmc3k_celltypist_raw,hk_genes,10,Ridge,0.2617582169618523,0.0380152280850351
+pbmc3k_celltypist_raw,hk_genes,20,Ridge,0.3122672383254803,0.0466817829191678
+pbmc3k_celltypist_raw,hk_genes,50,Ridge,0.4210064174066946,0.0557453797424893
+pbmc3k_celltypist_raw,hk_genes,100,Ridge,0.4795149964226383,0.0355514174898276
+pbmc3k_celltypist_raw,hk_genes,200,Ridge,0.5961970836123356,0.0388692813743457
+pbmc3k_celltypist_raw,hk_genes,250,Ridge,0.586115174721823,0.0442883874930454
+pbmc3k_celltypist_raw,hk_genes,500,Ridge,0.6871539570408426,0.0403072122517234
+pbmc3k_celltypist_raw,hk_genes,1000,Ridge,0.7016895667989551,0.0348653006150754
+pbmc3k_celltypist_raw,hvgs,10,Ridge,0.2714054085239989,0.0407931522432436
+pbmc3k_celltypist_raw,hvgs,20,Ridge,0.3495793346176981,0.0578731330810719
+pbmc3k_celltypist_raw,hvgs,50,Ridge,0.507230602259206,0.1070315019151461
+pbmc3k_celltypist_raw,hvgs,100,Ridge,0.6642199265646732,0.1009845098417722
+pbmc3k_celltypist_raw,hvgs,200,Ridge,0.7682367203593641,0.063946964955733
+pbmc3k_celltypist_raw,hvgs,250,Ridge,0.8177423403174726,0.0641358987090629
+pbmc3k_celltypist_raw,hvgs,500,Ridge,0.8766048078882459,0.050093808706085
+pbmc3k_celltypist_raw,hvgs,1000,Ridge,0.9821360484423932,1.1102230246251563e-16
+pbmc3k_celltypist_raw,non_hvgs,10,Ridge,0.2470977127823532,0.038500755425926
+pbmc3k_celltypist_raw,non_hvgs,20,Ridge,0.3007295576883095,0.0467006884326158
+pbmc3k_celltypist_raw,non_hvgs,50,Ridge,0.3515774404845113,0.0465145318899614
+pbmc3k_celltypist_raw,non_hvgs,100,Ridge,0.4821887182183724,0.0692625142301647
+pbmc3k_celltypist_raw,non_hvgs,200,Ridge,0.5875520749961429,0.0719611960044897
+pbmc3k_celltypist_raw,non_hvgs,250,Ridge,0.6026177378651661,0.0529750126286777
+pbmc3k_celltypist_raw,non_hvgs,500,Ridge,0.7236342352023551,0.0496866538447397
+pbmc3k_celltypist_raw,non_hvgs,1000,Ridge,0.7843688136489237,0.0479283594220992
+pbmc3k_celltypist_raw,union_cluster_genes,10,Ridge,0.5735431793596545,0.1027340804868658
+pbmc3k_celltypist_raw,union_cluster_genes,20,Ridge,0.7239623845861402,0.068167323035489
+pbmc3k_celltypist_raw,union_cluster_genes,50,Ridge,0.9054643155011244,0.048299855278797
+qian_breast,hk_genes,10,RF,0.2905352983287872,0.0298390595758302
+qian_breast,hk_genes,20,RF,0.3908210085295062,0.0621957943218834
+qian_breast,hk_genes,50,RF,0.657482276826196,0.0557454038809644
+qian_breast,hk_genes,100,RF,0.7480762217075779,0.0345227953929659
+qian_breast,hk_genes,200,RF,0.8583540496405652,0.0243418033196127
+qian_breast,hk_genes,250,RF,0.867298313363279,0.0149786084889323
+qian_breast,hk_genes,500,RF,0.908065842913304,0.0070832222460026
+qian_breast,hk_genes,1000,RF,0.9322429294875914,0.0082610506096021
+qian_breast,hvgs,10,RF,0.4982079592809855,0.0878692573095989
+qian_breast,hvgs,20,RF,0.6780065705124125,0.1017115172992754
+qian_breast,hvgs,50,RF,0.8737939378620414,0.0373515926468735
+qian_breast,hvgs,100,RF,0.9535036309900984,0.0153677776964717
+qian_breast,hvgs,200,RF,0.9774300836091476,0.0096054482046014
+qian_breast,hvgs,250,RF,0.979897208358506,0.0044316693554513
+qian_breast,hvgs,500,RF,0.9833672746357563,0.0042526227336799
+qian_breast,hvgs,1000,RF,0.9863865103530964,0.0017048157776314
+qian_breast,non_hvgs,10,RF,0.2633617891298595,0.0367485798182358
+qian_breast,non_hvgs,20,RF,0.3069363173214884,0.0559406803283548
+qian_breast,non_hvgs,50,RF,0.4862177089305746,0.0430642360497205
+qian_breast,non_hvgs,100,RF,0.6326803558550866,0.0630189278957385
+qian_breast,non_hvgs,200,RF,0.8221169202524046,0.0476960197404485
+qian_breast,non_hvgs,250,RF,0.8497742494139185,0.0275823847707476
+qian_breast,non_hvgs,500,RF,0.9184451989552762,0.0113835417071335
+qian_breast,non_hvgs,1000,RF,0.9447647098323112,0.0069616983253218
+qian_breast,union_cluster_genes,10,RF,0.7750499009433987,0.0533812915939652
+qian_breast,union_cluster_genes,20,RF,0.9100677080733052,0.0416630417492464
+qian_breast,union_cluster_genes,50,RF,0.9705018678466764,0.0099342752686357
+qian_breast,union_cluster_genes,100,RF,0.9758224211428204,0.0041527812451054
+qian_breast,hk_genes,10,Ridge,0.2816131342745264,0.0212575330054031
+qian_breast,hk_genes,20,Ridge,0.329606731592107,0.0264558850974649
+qian_breast,hk_genes,50,Ridge,0.5180117211609564,0.0388459566966059
+qian_breast,hk_genes,100,Ridge,0.6453973295875313,0.0347225054632345
+qian_breast,hk_genes,200,Ridge,0.7891393935581917,0.0279048269403308
+qian_breast,hk_genes,250,Ridge,0.827629849227657,0.0185911909053479
+qian_breast,hk_genes,500,Ridge,0.9046672968266158,0.0168877814665471
+qian_breast,hk_genes,1000,Ridge,0.9519403569058882,0.0046378446978035
+qian_breast,hvgs,10,Ridge,0.4788311993623109,0.0714608613517595
+qian_breast,hvgs,20,Ridge,0.6754716515866674,0.106377171467507
+qian_breast,hvgs,50,Ridge,0.849410685301802,0.0370259972125747
+qian_breast,hvgs,100,Ridge,0.92211826659423,0.0195345551294532
+qian_breast,hvgs,200,Ridge,0.9687727045355518,0.0065189636452931
+qian_breast,hvgs,250,Ridge,0.9722818330297208,0.0092082048206882
+qian_breast,hvgs,500,Ridge,0.9816630706245296,0.0060099086177691
+qian_breast,hvgs,1000,Ridge,0.987515505006823,1.1102230246251563e-16
+qian_breast,non_hvgs,10,Ridge,0.2587648420859504,0.0332894824755609
+qian_breast,non_hvgs,20,Ridge,0.3210954080138301,0.0620969433278573
+qian_breast,non_hvgs,50,Ridge,0.4906375131468429,0.0368429831040857
+qian_breast,non_hvgs,100,Ridge,0.6082193238712773,0.0533669711524614
+qian_breast,non_hvgs,200,Ridge,0.7794736369042753,0.043818025965632
+qian_breast,non_hvgs,250,Ridge,0.8180180900095705,0.0386312411412682
+qian_breast,non_hvgs,500,Ridge,0.8869817054888453,0.0148401720262436
+qian_breast,non_hvgs,1000,Ridge,0.9395946672615764,0.0107376952211046
+qian_breast,union_cluster_genes,10,Ridge,0.7442388157996751,0.0576361957115886
+qian_breast,union_cluster_genes,20,Ridge,0.8525353319561937,0.030681108411374
+qian_breast,union_cluster_genes,50,Ridge,0.929751172949439,0.0176215942605425
+qian_breast,union_cluster_genes,100,Ridge,0.9658475039642258,0.008439181451757
+wu_breast_20k,hk_genes,10,RF,0.2633271067310262,0.0245579339189987
+wu_breast_20k,hk_genes,20,RF,0.3306742832575115,0.0480180661261213
+wu_breast_20k,hk_genes,50,RF,0.5288833390138199,0.0985004177352149
+wu_breast_20k,hk_genes,100,RF,0.6671656810117491,0.0517466894530035
+wu_breast_20k,hk_genes,200,RF,0.8114663130313831,0.0349650460375242
+wu_breast_20k,hk_genes,250,RF,0.8309344982539641,0.0279987631728379
+wu_breast_20k,hk_genes,500,RF,0.8827905402463436,0.0125458100289172
+wu_breast_20k,hk_genes,1000,RF,0.9155366075396812,0.0072652503338972
+wu_breast_20k,hvgs,10,RF,0.4409718933907776,0.0379217394395345
+wu_breast_20k,hvgs,20,RF,0.6497504289644821,0.0356002236156499
+wu_breast_20k,hvgs,50,RF,0.8597167407281738,0.0473955644834477
+wu_breast_20k,hvgs,100,RF,0.9520143280937594,0.0198180960123578
+wu_breast_20k,hvgs,200,RF,0.9842051114976276,0.0068492955105007
+wu_breast_20k,hvgs,250,RF,0.9894829323643808,0.0022217427899666
+wu_breast_20k,hvgs,500,RF,0.9938957633011324,0.0007921593151536
+wu_breast_20k,hvgs,1000,RF,0.9956272117454148,0.0002673169336399
+wu_breast_20k,non_hvgs,10,RF,0.2019214710030191,0.0212304382974851
+wu_breast_20k,non_hvgs,20,RF,0.2698298107392589,0.0234485515767243
+wu_breast_20k,non_hvgs,50,RF,0.3341186141501128,0.0459649829833596
+wu_breast_20k,non_hvgs,100,RF,0.4381021437604755,0.0460929115064774
+wu_breast_20k,non_hvgs,200,RF,0.5997528369659804,0.0408609146702023
+wu_breast_20k,non_hvgs,250,RF,0.6282796810247466,0.0389839614693199
+wu_breast_20k,non_hvgs,500,RF,0.7716230591261948,0.0342936492345162
+wu_breast_20k,non_hvgs,1000,RF,0.8724998636974272,0.0195487119731588
+wu_breast_20k,union_cluster_genes,10,RF,0.7505073372714837,0.04365869483056
+wu_breast_20k,union_cluster_genes,20,RF,0.8948831008912649,0.0377418926827511
+wu_breast_20k,union_cluster_genes,50,RF,0.982604107328052,0.0022611712948897
+wu_breast_20k,union_cluster_genes,100,RF,0.990589350884634,0.0010592699375737
+wu_breast_20k,hk_genes,10,Ridge,0.2662590627797516,0.0187338525755836
+wu_breast_20k,hk_genes,20,Ridge,0.3164030009160151,0.0267345347997084
+wu_breast_20k,hk_genes,50,Ridge,0.443532344894288,0.046640451436686
+wu_breast_20k,hk_genes,100,Ridge,0.5805038370041162,0.0264321215420196
+wu_breast_20k,hk_genes,200,Ridge,0.7320373432798636,0.0234243447447042
+wu_breast_20k,hk_genes,250,Ridge,0.7797649078782869,0.0357553328587954
+wu_breast_20k,hk_genes,500,Ridge,0.8761791467055631,0.0172563449743935
+wu_breast_20k,hk_genes,1000,Ridge,0.9374247915663568,0.007994533907823
+wu_breast_20k,hvgs,10,Ridge,0.4266323673759732,0.0417468618309017
+wu_breast_20k,hvgs,20,Ridge,0.6337129321910089,0.0540186903560525
+wu_breast_20k,hvgs,50,Ridge,0.8411665841031934,0.0363782501172715
+wu_breast_20k,hvgs,100,Ridge,0.9268512206942844,0.0155666302153797
+wu_breast_20k,hvgs,200,Ridge,0.9747237152950716,0.0060137926648928
+wu_breast_20k,hvgs,250,Ridge,0.9803560500628312,0.0035094322990291
+wu_breast_20k,hvgs,500,Ridge,0.9886413781341972,0.0034008326789047
+wu_breast_20k,hvgs,1000,Ridge,0.9878621839611216,1.6621506344627336e-07
+wu_breast_20k,non_hvgs,10,Ridge,0.2010381020135265,0.020492084379971
+wu_breast_20k,non_hvgs,20,Ridge,0.2739903338069712,0.0267309592184505
+wu_breast_20k,non_hvgs,50,Ridge,0.3630135420316726,0.0484171821193982
+wu_breast_20k,non_hvgs,100,Ridge,0.4707081586332242,0.0333114120765611
+wu_breast_20k,non_hvgs,200,Ridge,0.627260688659058,0.0275766422380391
+wu_breast_20k,non_hvgs,250,Ridge,0.647083921582434,0.0396902305071969
+wu_breast_20k,non_hvgs,500,Ridge,0.7716575112594337,0.0248722753687827
+wu_breast_20k,non_hvgs,1000,Ridge,0.8698573644646498,0.0099967957001899
+wu_breast_20k,union_cluster_genes,10,Ridge,0.7247940958128334,0.0310001066886017
+wu_breast_20k,union_cluster_genes,20,Ridge,0.8594822109641116,0.039740918411527
+wu_breast_20k,union_cluster_genes,50,Ridge,0.953206878280912,0.0066148303328643
+wu_breast_20k,union_cluster_genes,100,Ridge,0.9756518933210572,0.0027949958991465

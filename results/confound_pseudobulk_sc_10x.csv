@@ -1,0 +1,21 @@
+dataset,mode,gene_class,n_genes,model,note,real,random_uniform,random_matched,vs_uniform,vs_matched
+sc_10x,pseudobulk,union_cluster_genes,50,RF,"pseudobulk pools of 10, n=89",1.0,1.0,1.0,0.0,0.0
+sc_10x,pseudobulk,union_cluster_genes,50,Ridge,"pseudobulk pools of 10, n=89",1.0,1.0,1.0,0.0,0.0
+sc_10x,pseudobulk,hvgs,50,RF,"pseudobulk pools of 10, n=89",1.0,1.0,1.0,0.0,0.0
+sc_10x,pseudobulk,hvgs,50,Ridge,"pseudobulk pools of 10, n=89",1.0,1.0,1.0,0.0,0.0
+sc_10x,pseudobulk,hvgs,100,RF,"pseudobulk pools of 10, n=89",1.0,1.0,1.0,0.0,0.0
+sc_10x,pseudobulk,hvgs,100,Ridge,"pseudobulk pools of 10, n=89",1.0,1.0,1.0,0.0,0.0
+sc_10x,pseudobulk,hvgs,200,RF,"pseudobulk pools of 10, n=89",1.0,1.0,1.0,0.0,0.0
+sc_10x,pseudobulk,hvgs,200,Ridge,"pseudobulk pools of 10, n=89",1.0,1.0,1.0,0.0,0.0
+sc_10x,pseudobulk,hk_genes,50,RF,"pseudobulk pools of 10, n=89",1.0,1.0,1.0,0.0,0.0
+sc_10x,pseudobulk,hk_genes,50,Ridge,"pseudobulk pools of 10, n=89",1.0,1.0,1.0,0.0,0.0
+sc_10x,pseudobulk,hk_genes,100,RF,"pseudobulk pools of 10, n=89",1.0,1.0,1.0,0.0,0.0
+sc_10x,pseudobulk,hk_genes,100,Ridge,"pseudobulk pools of 10, n=89",1.0,1.0,1.0,0.0,0.0
+sc_10x,pseudobulk,hk_genes,200,RF,"pseudobulk pools of 10, n=89",1.0,1.0,1.0,0.0,0.0
+sc_10x,pseudobulk,hk_genes,200,Ridge,"pseudobulk pools of 10, n=89",1.0,1.0,1.0,0.0,0.0
+sc_10x,pseudobulk,non_hvgs,50,RF,"pseudobulk pools of 10, n=89",1.0,1.0,1.0,0.0,0.0
+sc_10x,pseudobulk,non_hvgs,50,Ridge,"pseudobulk pools of 10, n=89",0.9992063492063492,1.0,1.0,-0.0007936507936507908,-0.0007936507936507908
+sc_10x,pseudobulk,non_hvgs,100,RF,"pseudobulk pools of 10, n=89",1.0,1.0,1.0,0.0,0.0
+sc_10x,pseudobulk,non_hvgs,100,Ridge,"pseudobulk pools of 10, n=89",1.0,1.0,1.0,0.0,0.0
+sc_10x,pseudobulk,non_hvgs,200,RF,"pseudobulk pools of 10, n=89",1.0,1.0,1.0,0.0,0.0
+sc_10x,pseudobulk,non_hvgs,200,Ridge,"pseudobulk pools of 10, n=89",1.0,1.0,1.0,0.0,0.0

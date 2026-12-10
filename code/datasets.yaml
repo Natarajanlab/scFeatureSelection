@@ -1,0 +1,255 @@
+# Dataset registry for the annotation-method harnesses.
+#
+# Add a new dataset by appending an entry here — no code changes needed. Every
+# harness (retrained_methods_curves.py, frozen_celltypist_curves.py,
+# geneformer_probe.py, export_subsets.py) reads this file.
+#
+# Required keys
+#   kind   one of:
+#            h5ad              AnnData; label taken from obs[<label>]
+#            csv_cells_x_genes rows = cells, columns = genes (+ label column)
+#            csv_genes_x_cells rows = genes, columns = cells (transposed on load)
+#            parquet           rows = cells, columns = genes (+ label column)
+#   path   matrix file
+#   hvg    CSV with a 'gene' column listing the HVGs (non-HVGs = everything else)
+#   uc     CSV of union-cluster marker genes (any shape; all cells are read)
+#
+# Optional keys
+#   label       label column name; for csv_cells_x_genes/parquet defaults to the
+#               last column; for h5ad defaults to 'cell_type'
+#   label_file  separate metadata CSV (csv_genes_x_cells); defaults to the matrix
+#               path with '.count' replaced by '.metadata'
+#   label_col   column inside label_file
+#   hk          housekeeping gene list; defaults to the symbol list, or the
+#               Ensembl list when the matrix uses ENSG identifiers
+#   drop_cols   extra columns to remove before analysis (e.g. cell identifiers)
+#   named_labels  true if the labels are cell-type names a pretrained annotator
+#               could plausibly emit (enables mapped accuracy in the frozen
+#               CellTypist harness); default false
+
+# The four PBMC-3k tasks share one expression matrix and differ only in their
+# labels, so the matrix is stored once and each task names its own label file.
+pbmc3k_1000hvgs_leiden0_02:
+  kind: csv_cells_x_genes
+  path: Data/pbmc3k_processed/pbmc3k_matrix.csv
+  label_file: Data/pbmc3k_processed/pbmc3k_labels_leiden0.02.csv
+  hvg: Data/pbmc3k_after_clustering/HVG1000_genes.csv
+  uc: Data/pbmc3k_after_clustering/HVG1000_leiden0.02_top20_genes.csv
+  fs_list: inputs/dubstepr/pbmc3k_celltypist_labels_dubstepr_genes.csv
+  fs_list_optimal: inputs/dubstepr/pbmc3k_celltypist_labels_dubstepr_genes_optimal.csv
+  fs_list_mixhvg: inputs/selectors/pbmc3k_celltypist_labels_mixhvg_genes.csv
+  fs_list_triku: inputs/selectors/pbmc3k_celltypist_labels_triku_genes.csv
+
+pbmc3k_1000hvgs_leiden0_5:
+  kind: csv_cells_x_genes
+  path: Data/pbmc3k_processed/pbmc3k_matrix.csv
+  label_file: Data/pbmc3k_processed/pbmc3k_labels_leiden0.5.csv
+  hvg: Data/pbmc3k_after_clustering/HVG1000_genes.csv
+  uc: Data/pbmc3k_after_clustering/HVG1000_leiden0.5_top20_genes.csv
+  fs_list: inputs/dubstepr/pbmc3k_celltypist_labels_dubstepr_genes.csv
+  fs_list_optimal: inputs/dubstepr/pbmc3k_celltypist_labels_dubstepr_genes_optimal.csv
+  fs_list_mixhvg: inputs/selectors/pbmc3k_celltypist_labels_mixhvg_genes.csv
+  fs_list_triku: inputs/selectors/pbmc3k_celltypist_labels_triku_genes.csv
+
+# EXCLUDED FROM NEW RUNS (2026-08-29). Leiden 2.0 asks for 19 clusters from
+# 2,698 cells. Given every non-HVG the best method reaches 0.50 PR-AUC, and given
+# every gene 0.54 (chance: 0.04), so it measures task difficulty rather than
+# feature selection. HVGs and markers reach 0.73, but both are circular on
+# these labels: the clusters were built from the HVGs and the markers from the
+# clusters. The entry is kept only so existing results still
+# load — do not include it in new experiments.
+pbmc3k_1000hvgs_leiden2_0:
+  kind: csv_cells_x_genes
+  path: Data/pbmc3k_processed/pbmc3k_matrix.csv
+  label_file: Data/pbmc3k_processed/pbmc3k_labels_leiden2.0.csv
+  hvg: Data/pbmc3k_after_clustering/HVG1000_genes.csv
+  uc: Data/pbmc3k_after_clustering/HVG1000_leiden2.0_top20_genes.csv
+
+pbmc3k_celltypist_labels:
+  counts_path: Data/pbmc3k_processed/pbmc3k_counts_matrix.csv   # raw counts, same cells and genes
+  kind: csv_cells_x_genes
+  path: Data/pbmc3k_processed/pbmc3k_matrix.csv
+  label_file: Data/pbmc3k_processed/pbmc3k_labels_celltypist.csv
+  hvg: Data/pbmc3k_after_clustering/HVG1000_genes.csv
+  uc: Data/pbmc3k_after_clustering/pbmc3k_celltypist_top20_genes.csv
+  named_labels: true
+  fs_list: inputs/dubstepr/pbmc3k_celltypist_labels_dubstepr_genes.csv
+  fs_list_optimal: inputs/dubstepr/pbmc3k_celltypist_labels_dubstepr_genes_optimal.csv
+  fs_list_mixhvg: inputs/selectors/pbmc3k_celltypist_labels_mixhvg_genes.csv
+  fs_list_triku: inputs/selectors/pbmc3k_celltypist_labels_triku_genes.csv
+
+pbmc10k_celltypist_labels:
+  kind: parquet
+  path: Data/pbmc10k_processed/pbmc10k_celltypist_labels.parquet
+  label: celltypist_cell_label_coarse
+  drop_cols: [cell_name]
+  hvg: Data/pbmc10k_after_clustering/HVG1000_genes.csv
+  uc: Data/pbmc10k_after_clustering/pbmc10k_celltypist_top20_genes.csv
+  named_labels: true
+  fs_list: inputs/dubstepr/pbmc10k_celltypist_labels_dubstepr_genes.csv
+  fs_list_optimal: inputs/dubstepr/pbmc10k_celltypist_labels_dubstepr_genes_optimal.csv
+  fs_list_mixhvg: inputs/selectors/pbmc10k_celltypist_labels_mixhvg_genes.csv
+  fs_list_triku: inputs/selectors/pbmc10k_celltypist_labels_triku_genes.csv
+
+zheng_cd4:
+  fs_list_dubstepr_own: inputs/dubstepr/zheng_cd4_dubstepr_genes.csv
+  kind: h5ad
+  path: Data/Zheng_Data/zheng_pbmc_cd4_only.h5ad
+  label: cell_type
+  hvg: Data/Zheng_Data/zheng_cd4_HVG1000_genes.csv
+  uc: Data/Zheng_Data/zheng_cd4_top20_genes.csv
+  named_labels: true
+  fs_list: inputs/dubstepr/zheng_cd4_dubstepr_genes.csv
+  fs_list_optimal: inputs/dubstepr/zheng_cd4_dubstepr_genes_optimal.csv
+  fs_list_mixhvg: inputs/selectors/zheng_cd4_mixhvg_genes.csv
+  fs_list_triku: inputs/selectors/zheng_cd4_triku_genes.csv
+
+zheng_selected:
+  fs_list_dubstepr_own: inputs/dubstepr/zheng_selected_dubstepr_genes.csv
+  kind: h5ad
+  path: Data/Zheng_Data/zheng_pbmc_selected_celltypes.h5ad
+  label: cell_type
+  hvg: Data/Zheng_Data/zheng_all_HVG1000_genes.csv
+  uc: Data/Zheng_Data/zheng_all_top20_genes.csv
+  named_labels: true
+  fs_list: inputs/dubstepr/zheng_selected_dubstepr_genes.csv
+  fs_list_optimal: inputs/dubstepr/zheng_selected_dubstepr_genes_optimal.csv
+  fs_list_mixhvg: inputs/selectors/zheng_selected_mixhvg_genes.csv
+  fs_list_triku: inputs/selectors/zheng_selected_triku_genes.csv
+
+sc_10x:
+  kind: csv_genes_x_cells
+  path: Data/Tian/tian_data/sc_10x.count.csv
+  label_col: cell_line_demuxlet
+  hvg: Data/Tian/tian_clustering_Result_gene_list/cl3_10x_HVG1000_genes.csv
+  uc: Data/Tian/tian_clustering_Result_gene_list/cl3_10x_top20_genes.csv
+  fs_list: Data/Tian/tian_clustering_Result_gene_list/dubstepr_fs_list.csv
+  fs_list_optimal: inputs/dubstepr/sc_10x_dubstepr_genes_optimal.csv
+  # DUBStepR's ranked pool from our own run, so Tian 10x can be compared
+  # like-for-like with mixHVG and triku (fs_list above is the published list)
+  fs_list_dubstepr_own: inputs/dubstepr/sc_10x_dubstepr_genes.csv
+  fs_list_mixhvg: inputs/selectors/sc_10x_mixhvg_genes.csv
+  fs_list_triku: inputs/selectors/sc_10x_triku_genes.csv
+
+sc_dropseq:
+  fs_list_dubstepr_own: inputs/dubstepr/sc_dropseq_dubstepr_genes.csv
+  fs_list_triku: inputs/selectors/sc_dropseq_triku_genes.csv
+  fs_list_mixhvg: inputs/selectors/sc_dropseq_mixhvg_genes.csv
+  kind: csv_genes_x_cells
+  path: Data/Tian/tian_data/sc_dropseq.count.csv
+  label_col: cell_line_demuxlet
+  hvg: Data/Tian/tian_clustering_Result_gene_list/cl3_dropseq_HVG1000_genes.csv
+  uc: Data/Tian/tian_clustering_Result_gene_list/cl3_dropseq_top20_genes.csv
+  fs_list: Data/Tian/tian_clustering_Result_gene_list/dubstepr_fs_list.csv
+
+sc_celseq2:
+  fs_list_dubstepr_own: inputs/dubstepr/sc_celseq2_dubstepr_genes.csv
+  fs_list_triku: inputs/selectors/sc_celseq2_triku_genes.csv
+  fs_list_mixhvg: inputs/selectors/sc_celseq2_mixhvg_genes.csv
+  kind: csv_genes_x_cells
+  path: Data/Tian/tian_data/sc_celseq2.count.csv
+  label_col: cell_line_demuxlet
+  hvg: Data/Tian/tian_clustering_Result_gene_list/cl3_celseq2_HVG1000_genes.csv
+  uc: Data/Tian/tian_clustering_Result_gene_list/cl3_celseq2_top20_genes.csv
+  fs_list: Data/Tian/tian_clustering_Result_gene_list/dubstepr_fs_list.csv
+
+sc_10x_5cl:
+  fs_list_dubstepr_own: inputs/dubstepr/sc_10x_5cl_dubstepr_genes.csv
+  fs_list_triku: inputs/selectors/sc_10x_5cl_triku_genes.csv
+  fs_list_mixhvg: inputs/selectors/sc_10x_5cl_mixhvg_genes.csv
+  kind: csv_genes_x_cells
+  path: Data/Tian/tian_data/sc_10x_5cl.count.csv
+  label_col: cell_line_demuxlet
+  hvg: Data/Tian/tian_clustering_Result_gene_list/cl5_10x_HVG1000_genes.csv
+  uc: Data/Tian/tian_clustering_Result_gene_list/cl5_10x_top20_genes.csv
+  fs_list: Data/Tian/tian_clustering_Result_gene_list/dubstepr_fs_list.csv
+
+# The 5-line CEL-seq2 plate used in the manuscript (305 cells). Note the ENSG
+# matrix, not sc_celseq2_5cl_p3.count.csv: that one is keyed by gene symbol and
+# overlaps the ENSG gene lists by only 32/1000. Labels live in the symbol
+# file's metadata, hence the explicit label_file.
+sc_celseq2_5cl_p3:
+  fs_list_dubstepr_own: inputs/dubstepr/sc_celseq2_5cl_p3_dubstepr_genes.csv
+  fs_list_triku: inputs/selectors/sc_celseq2_5cl_p3_triku_genes.csv
+  fs_list_mixhvg: inputs/selectors/sc_celseq2_5cl_p3_mixhvg_genes.csv
+  kind: csv_genes_x_cells
+  path: Data/Tian/tian_data/sc_celseq2_5cl_p3_ensg.count.csv
+  label_file: Data/Tian/tian_data/sc_celseq2_5cl_p3.metadata.csv
+  label_col: cell_line_demuxlet
+  hvg: Data/Tian/tian_clustering_Result_gene_list/cl5_celseq2_p3_HVG1000_genes.csv
+  uc: Data/Tian/tian_clustering_Result_gene_list/cl5_celseq2_p3_top20_genes.csv
+  fs_list: Data/Tian/tian_clustering_Result_gene_list/dubstepr_fs_list.csv
+
+# Plate p1 (297 cells) — superseded by p3 above, which is the plate the
+# manuscript reports. Kept so existing p1 results still load.
+sc_celseq2_5cl_p1:
+  kind: csv_genes_x_cells
+  path: Data/Tian/tian_data/sc_celseq2_5cl_p1.count.csv
+  label_col: cell_line_demuxlet
+  hvg: Data/Tian/tian_clustering_Result_gene_list/cl5_celseq2_p1_HVG1000_genes.csv
+  uc: Data/Tian/tian_clustering_Result_gene_list/cl5_celseq2_p1__top20_genes.csv
+
+# DUBStepR selections we ran ourselves on these matrices (see
+# code/dubstepr/). Unlike the Tian list, which is published alongside
+# the data, these are derived here -- the gene lists are committed so
+# reproducing them needs no R.
+
+# CellTypist labels without majority voting. The published
+# model's per-cell predictions, with no over-clustering of our own cells, so the
+# labels are independent of HVG selection on this data. Classes under 20 cells
+# are dropped because a stratified split needs at least two cells per class and
+# macro averaging is unstable on singletons.
+pbmc3k_celltypist_raw:
+  fs_list_dubstepr_own: inputs/dubstepr/pbmc3k_celltypist_labels_dubstepr_genes.csv
+  fs_list_triku: inputs/selectors/pbmc3k_celltypist_labels_triku_genes.csv
+  fs_list_mixhvg: inputs/selectors/pbmc3k_celltypist_labels_mixhvg_genes.csv
+  counts_path: Data/pbmc3k_processed/pbmc3k_counts_matrix.csv   # raw counts, same cells and genes
+  kind: csv_cells_x_genes
+  path: Data/pbmc3k_processed/pbmc3k_matrix.csv
+  label_file: Data/pbmc3k_processed/pbmc3k_labels_celltypist_raw_min20.csv
+  subset_to_labelled: true
+  hvg: Data/pbmc3k_after_clustering/HVG1000_genes.csv
+  uc: Data/pbmc3k_after_clustering/pbmc3k_celltypist_top20_genes.csv
+  named_labels: true
+
+pbmc10k_celltypist_raw:
+  fs_list_dubstepr_own: inputs/dubstepr/pbmc10k_celltypist_labels_dubstepr_genes.csv
+  fs_list_triku: inputs/selectors/pbmc10k_celltypist_labels_triku_genes.csv
+  fs_list_mixhvg: inputs/selectors/pbmc10k_celltypist_labels_mixhvg_genes.csv
+  kind: parquet
+  path: Data/pbmc10k_processed/pbmc10k_celltypist_labels.parquet
+  label_file: Data/pbmc10k_processed/pbmc10k_labels_celltypist_raw_min20.csv
+  subset_to_labelled: true
+  drop_cols: [cell_name, celltypist_cell_label_coarse]
+  hvg: Data/pbmc10k_after_clustering/HVG1000_genes.csv
+  uc: Data/pbmc10k_after_clustering/pbmc10k_celltypist_top20_genes.csv
+  named_labels: true
+
+# Breast-cancer atlases, restricted to the seven cell types the two cohorts
+# share. Wu is a 20,000-cell subsample stratified over cell type x patient
+# (26 patients); the patient-held-out analysis uses all 78,569 cells instead.
+wu_breast_20k:
+  fs_list_dubstepr_own: inputs/dubstepr/wu_breast_20k_dubstepr_genes.csv
+  fs_list_triku: inputs/selectors/wu_breast_20k_triku_genes.csv
+  fs_list_mixhvg: inputs/selectors/wu_breast_20k_mixhvg_genes.csv
+  kind: parquet
+  path: Data/Wu_2021_HVG1000/wu_shared7_20k.parquet
+  label_file: Data/Wu_2021_HVG1000/wu_labels_shared7_20k.csv
+  label: cell_type
+  hvg: Data/Wu_Qian/Wu_hvg1000_genes.csv
+  uc: Data/Wu_Qian/Wu_hvg1000_top20_genes.csv
+  named_labels: true
+
+qian_breast:
+  fs_list_dubstepr_own: inputs/dubstepr/qian_breast_dubstepr_genes.csv
+  fs_list_triku: inputs/selectors/qian_breast_triku_genes.csv
+  fs_list_mixhvg: inputs/selectors/qian_breast_mixhvg_genes.csv
+  kind: parquet
+  path: Data/Qian2020_processed/Data_Qian2020_Breast_annotated_with_HVG1000_leiden_0_02_cluster_numbers.parquet
+  label_file: Data/Qian2020_processed/qian_labels_shared7.csv
+  label: cell_type
+  subset_to_labelled: true
+  drop_cols: [leiden_0.02, cell_name]
+  hvg: Data/Wu_Qian/Qian_hvg1000_genes.csv
+  uc: Data/Wu_Qian/Qian_hvg1000_top20_genes.csv
+  named_labels: true

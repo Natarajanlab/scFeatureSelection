@@ -1,0 +1,23 @@
+dataset,mode,gene_class,n_genes,model,note,real,random_uniform,random_matched,vs_uniform,vs_matched
+sc_celseq2_5cl_p3,pseudobulk,union_cluster_genes,50,RF,"pseudobulk pools of 10, n=28",1.0,1.0,1.0,0.0,0.0
+sc_celseq2_5cl_p3,pseudobulk,union_cluster_genes,50,Ridge,"pseudobulk pools of 10, n=28",1.0,0.9640000000000001,1.0,0.03599999999999992,0.0
+sc_celseq2_5cl_p3,pseudobulk,union_cluster_genes,100,RF,"pseudobulk pools of 10, n=28",1.0,1.0,1.0,0.0,0.0
+sc_celseq2_5cl_p3,pseudobulk,union_cluster_genes,100,Ridge,"pseudobulk pools of 10, n=28",1.0,0.99,1.0,0.010000000000000009,0.0
+sc_celseq2_5cl_p3,pseudobulk,hvgs,50,RF,"pseudobulk pools of 10, n=28",1.0,1.0,1.0,0.0,0.0
+sc_celseq2_5cl_p3,pseudobulk,hvgs,50,Ridge,"pseudobulk pools of 10, n=28",0.99,0.9640000000000001,0.9766666666666666,0.025999999999999912,0.01333333333333342
+sc_celseq2_5cl_p3,pseudobulk,hvgs,100,RF,"pseudobulk pools of 10, n=28",1.0,1.0,1.0,0.0,0.0
+sc_celseq2_5cl_p3,pseudobulk,hvgs,100,Ridge,"pseudobulk pools of 10, n=28",1.0,0.9800000000000001,1.0,0.019999999999999907,0.0
+sc_celseq2_5cl_p3,pseudobulk,hvgs,200,RF,"pseudobulk pools of 10, n=28",1.0,1.0,1.0,0.0,0.0
+sc_celseq2_5cl_p3,pseudobulk,hvgs,200,Ridge,"pseudobulk pools of 10, n=28",1.0,1.0,1.0,0.0,0.0
+sc_celseq2_5cl_p3,pseudobulk,hk_genes,50,RF,"pseudobulk pools of 10, n=28",0.9800000000000001,1.0,1.0,-0.019999999999999907,-0.019999999999999907
+sc_celseq2_5cl_p3,pseudobulk,hk_genes,50,Ridge,"pseudobulk pools of 10, n=28",0.9633333333333333,0.9640000000000001,0.99,-0.0006666666666668153,-0.026666666666666727
+sc_celseq2_5cl_p3,pseudobulk,hk_genes,100,RF,"pseudobulk pools of 10, n=28",1.0,1.0,1.0,0.0,0.0
+sc_celseq2_5cl_p3,pseudobulk,hk_genes,100,Ridge,"pseudobulk pools of 10, n=28",1.0,0.9800000000000001,1.0,0.019999999999999907,0.0
+sc_celseq2_5cl_p3,pseudobulk,hk_genes,200,RF,"pseudobulk pools of 10, n=28",1.0,1.0,1.0,0.0,0.0
+sc_celseq2_5cl_p3,pseudobulk,hk_genes,200,Ridge,"pseudobulk pools of 10, n=28",1.0,1.0,1.0,0.0,0.0
+sc_celseq2_5cl_p3,pseudobulk,non_hvgs,50,RF,"pseudobulk pools of 10, n=28",0.9550000000000001,1.0,0.99,-0.04499999999999993,-0.03499999999999992
+sc_celseq2_5cl_p3,pseudobulk,non_hvgs,50,Ridge,"pseudobulk pools of 10, n=28",0.9033333333333331,0.9640000000000001,0.9566666666666667,-0.06066666666666698,-0.053333333333333566
+sc_celseq2_5cl_p3,pseudobulk,non_hvgs,100,RF,"pseudobulk pools of 10, n=28",1.0,1.0,0.99,0.0,0.010000000000000009
+sc_celseq2_5cl_p3,pseudobulk,non_hvgs,100,Ridge,"pseudobulk pools of 10, n=28",1.0,0.9800000000000001,0.9800000000000001,0.019999999999999907,0.019999999999999907
+sc_celseq2_5cl_p3,pseudobulk,non_hvgs,200,RF,"pseudobulk pools of 10, n=28",1.0,1.0,1.0,0.0,0.0
+sc_celseq2_5cl_p3,pseudobulk,non_hvgs,200,Ridge,"pseudobulk pools of 10, n=28",1.0,1.0,1.0,0.0,0.0

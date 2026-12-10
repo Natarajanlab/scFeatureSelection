@@ -1,0 +1,8 @@
+Data
+Plots/
+logs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*_env/
+.venv/

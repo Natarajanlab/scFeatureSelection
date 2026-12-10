@@ -1,0 +1,16 @@
+dataset,model,gene_class,n_genes,pool,pr_auc
+pbmc10k_celltypist_raw,kNN,hvgs,50,1000,0.6847608963137374
+pbmc10k_celltypist_raw,kNN,hvgs,100,1000,0.7968904901550599
+pbmc10k_celltypist_raw,kNN,hvgs,200,1000,0.9319334724676377
+pbmc10k_celltypist_raw,kNN,hvgs,1000,1000,0.9802035967282539
+pbmc10k_celltypist_raw,kNN,non_hvgs,50,32538,0.3206823325575499
+pbmc10k_celltypist_raw,kNN,non_hvgs,100,32538,0.3552114039261559
+pbmc10k_celltypist_raw,kNN,non_hvgs,200,32538,0.49955509385551766
+pbmc10k_celltypist_raw,kNN,non_hvgs,32538,32538,0.9687583373723464
+pbmc10k_celltypist_raw,kNN,hk_genes,50,2148,0.4295093301782974
+pbmc10k_celltypist_raw,kNN,hk_genes,100,2148,0.505616249761466
+pbmc10k_celltypist_raw,kNN,hk_genes,200,2148,0.5910554522798528
+pbmc10k_celltypist_raw,kNN,hk_genes,2148,2148,0.8253190862795237
+pbmc10k_celltypist_raw,kNN,union_cluster_genes,50,143,0.9678177377637504
+pbmc10k_celltypist_raw,kNN,union_cluster_genes,100,143,0.9791941057147986
+pbmc10k_celltypist_raw,kNN,union_cluster_genes,143,143,0.9820211646597949
