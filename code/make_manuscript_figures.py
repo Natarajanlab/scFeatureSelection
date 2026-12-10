@@ -137,9 +137,9 @@ CLASS_AXIS = {'non_hvgs': 'non-HVGs', 'hvgs': 'HVGs',
               'hk_genes': 'housekeeping genes',
               'union_cluster_genes': 'markers'}
 # supplementary counterparts of figure 1, one per remaining gene class
-SUPPLEMENTARY = {'S1': ('hvgs', 'figureS1_redundancy_hvgs'),
-                 'S2': ('hk_genes', 'figureS2_redundancy_housekeeping'),
-                 'S3': ('union_cluster_genes', 'figureS3_redundancy_markers')}
+SUPPLEMENTARY = {'S1': ('hvgs', 'FigS10A_retention_hvgs'),
+                 'S2': ('hk_genes', 'FigS10C_retention_housekeeping'),
+                 'S3': ('union_cluster_genes', 'FigS10B_retention_markers')}
 
 
 def retention_grid(root, gene_class, pct=10):
@@ -166,7 +166,7 @@ def colour_floor(root, gene_classes):
 def figure1(root, out_dir):
     """Main figure: the non-HVGs."""
     redundancy_figure(root, out_dir, 'non_hvgs',
-                      'figure1_redundancy_across_classifiers', vmin=70)
+                      'Fig3D-E_retention_non_hvgs', vmin=70)
 
 
 def supplementary(root, out_dir, key):
@@ -406,7 +406,7 @@ def figure2(root, out_dir, model='RF'):
                frameon=False, loc='upper center', bbox_to_anchor=(0.55, -0.10),
                ncol=5, fontsize=5.5, handlelength=1.8, columnspacing=1.2)
 
-    save(fig, out_dir, 'figure2_curation_at_equal_budget',
+    save(fig, out_dir, 'extra_gene_classes_at_equal_gene_number',
          f'{model} \u00b7 macro PR-AUC, 20 random draws per point \u00b7 '
          'a: 7 dataset-tasks with genotype or FACS labels, 50 genes per class \u00b7 '
          'b, c: DUBStepR selections; advantage = PR-AUC(curated) \u2212 PR-AUC(random draw of equal size)')
@@ -485,7 +485,7 @@ def figure3(root, out_dir):
                 arrowprops=dict(arrowstyle='-', lw=0.5, color='#888888'))
     panel_letter(ax, 'b', dx=-0.52)
 
-    save(fig, out_dir, 'figure3_where_it_fails',
+    save(fig, out_dir, 'extra_low_retention_tasks',
          'macro PR-AUC, 20 random draws per point \u00b7 '
          'a: Zheng FACS datasets, a random 10% of each gene class, mean of 7 classifiers (kNN excluded) \u00b7 '
          'b: Random Forest, all non-HVGs vs a random 10% of them')
@@ -552,7 +552,7 @@ def figure4(root, out_dir, model='RF'):
              transform=lax.transAxes, ha='center', va='top', fontsize=5.4,
              color='#555555', linespacing=1.5)
 
-    save(fig, out_dir, 'figure4_budget_curves',
+    save(fig, out_dir, 'extra_gene_number_curves',
          f'{model} \u00b7 macro PR-AUC, mean of 20 random draws per budget \u00b7 '
          '7 dataset-tasks with genotype or FACS labels, so union-cluster markers cannot be circular \u00b7 '
          'equal gene counts drawn from each class')
@@ -632,7 +632,7 @@ def figure5(root, out_dir, model='RF'):
     ax.text(0.0, -0.44, 'open marker: needed the whole gene class '
             '(its size is printed alongside)',
             transform=ax.transAxes, fontsize=5.6, color='#555555')
-    save(fig, out_dir, 'figure5_genes_needed',
+    save(fig, out_dir, 'extra_genes_needed',
          f'{model} \u00b7 macro PR-AUC, mean of 20 random draws per budget \u00b7 '
          '7 dataset-tasks with genotype or FACS labels \u00b7 '
          f'budgets tested: {", ".join(str(b) for b in BUDGETS)} genes')
@@ -683,7 +683,7 @@ def figure6(root, out_dir, model='RF'):
     ax.text(0.0, -0.34, 'dot: median of 7 datasets  \u00b7  bar: their range  '
             '\u00b7  "n/7": class too small on some datasets',
             transform=ax.transAxes, fontsize=5.6, color='#555555')
-    save(fig, out_dir, 'figure6_prauc_by_budget',
+    save(fig, out_dir, 'extra_prauc_by_gene_number',
          f'{model} \u00b7 macro PR-AUC, mean of 20 random draws per budget \u00b7 '
          '7 dataset-tasks with genotype or FACS labels \u00b7 '
          'equal gene counts drawn at random from each class')

@@ -3,7 +3,7 @@
 
     python code/plot_celltypist_labels.py
 
-Output: figures/figure14_celltypist_labels
+Output: figures/FigS4E-F_celltypist_labels
 """
 import glob, os, sys
 import matplotlib; matplotlib.use('Agg')
@@ -77,5 +77,5 @@ fig.text(0.0, 1.04, note, fontsize=5.2, color='#666666', va='bottom', ha='left',
          linespacing=1.6, transform=fig.transFigure)
 os.makedirs('figures', exist_ok=True)
 for e in ('pdf', 'png'):
-    fig.savefig(f'figures/figure14_celltypist_labels.{e}', bbox_inches='tight')
-print('wrote figures/figure14_celltypist_labels.pdf and .png')
+    fig.savefig(f'figures/FigS4E-F_celltypist_labels.{e}', bbox_inches='tight')
+print('wrote figures/FigS4E-F_celltypist_labels.pdf and .png')

@@ -3,7 +3,7 @@
 
     python code/plot_cross_protocol.py
 
-Output: figures/figure11_cross_protocol
+Output: figures/extra_cross_protocol
 """
 import os, sys
 import matplotlib; matplotlib.use('Agg')
@@ -51,5 +51,5 @@ fig.text(0.0, 1.03, note, fontsize=5.2, color='#666666', va='bottom', ha='left',
          linespacing=1.6, transform=fig.transFigure)
 os.makedirs('figures', exist_ok=True)
 for ext in ('pdf', 'png'):
-    fig.savefig(f'figures/figure11_cross_protocol.{ext}', bbox_inches='tight')
-print('wrote figures/figure11_cross_protocol.pdf and .png')
+    fig.savefig(f'figures/extra_cross_protocol.{ext}', bbox_inches='tight')
+print('wrote figures/extra_cross_protocol.pdf and .png')

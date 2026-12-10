@@ -41,9 +41,34 @@ python code/plot_celltypist_labels.py
 python code/plot_cross_protocol.py
 python code/plot_wu_generalisation.py
 python code/plot_strata.py
-python code/build_tables.py --out-dir tables              # tables T18 to T22
+python code/build_tables.py --out-dir tables              # Table S8 and four supporting tables
 python code/build_retention_matrix.py --gene-class non_hvgs --pct 10
 ```
+
+### File names
+
+Files in `figures/` and `tables/` carry the manuscript number. Files starting
+with `extra_` are supporting analyses that are not a numbered item of the
+manuscript. `_RF` and `_Ridge` give the classifier; the manuscript panels use RF.
+
+| File | Manuscript item | Script |
+|---|---|---|
+| `Fig3B-C_cross_cohort_annotation` | Fig. 3B, C | `plot_all_datasets.py --figure cross` |
+| `Fig3D-E_retention_non_hvgs` | Fig. 3D, E | `make_manuscript_figures.py` |
+| `Fig3F_selectors_vs_random_RF` | Fig. 3F | `plot_all_datasets.py --figure selectors` |
+| `Fig4A_matched_gene_numbers_RF` | Fig. 4A | `plot_all_datasets.py --figure counts` |
+| `Fig4B_abundance_matched_controls_RF` | Fig. 4B | `plot_all_datasets.py --figure confounds` |
+| `Fig5D-E_sergio` | Fig. 5D, E | `plot_sergio.py` |
+| `FigS4E-F_celltypist_labels` | Fig. S4E, F | `plot_celltypist_labels.py` |
+| `FigS6D-E_patient_holdout_RF` | Fig. S6D, E | `plot_all_datasets.py --figure donors` |
+| `FigS10A_retention_hvgs`, `FigS10B_retention_markers`, `FigS10C_retention_housekeeping` | Fig. S10A to C | `make_manuscript_figures.py` |
+| `FigS11_fold_restricted_selection_RF` | Fig. S11 | `plot_all_datasets.py --figure foldsafe` |
+| `TableS8_matched_gene_numbers.csv` | Table S8 | `build_tables.py` |
+| `TableS9_classifier_comparison.csv` | Table S9 | from `results/` (10% subsets, nine classifiers) |
+
+Panels of the original submission (Fig. 1, 2, 5A to C and the remaining
+supplementary panels) are drawn by `plot_merged_line_all.py` and the notebooks
+in `code/preprocessing/`.
 
 ## 3. Rerun the analyses
 

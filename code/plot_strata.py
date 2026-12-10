@@ -31,8 +31,7 @@ def main():
     ap.add_argument('--gene-class', default='non_hvgs')
     ap.add_argument('--out-dir', default='figures')
     ap.add_argument('--fig-name', default=None,
-                    help='output stem; defaults to figure7_ for the non-HVGs '
-                         '(the main-text panel) and figureS5_ for the HVGs')
+                    help='output file stem')
     args = ap.parse_args()
     d = pd.read_csv(f'results/strata_high_med_low_{args.model}.csv')
     d = d[d.gene_class == args.gene_class]
@@ -97,9 +96,7 @@ def main():
             f'dispersion recomputed within the class · fixed 80/20 split, seed 42')
     fig.text(0.0, 1.012, note, fontsize=5.2, color='#666666', va='bottom',
              ha='left', linespacing=1.6, transform=fig.transFigure)
-    stem = args.fig_name or (f'figure7_strata_{args.gene_class}'
-                             if args.gene_class == 'non_hvgs'
-                             else f'figureS5_strata_{args.gene_class}')
+    stem = args.fig_name or f'extra_variability_thirds_{args.gene_class}'
     os.makedirs(args.out_dir, exist_ok=True)
     for ext in ('pdf', 'png'):
         fig.savefig(os.path.join(args.out_dir, f'{stem}.{ext}'))

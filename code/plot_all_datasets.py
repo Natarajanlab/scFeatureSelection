@@ -47,7 +47,7 @@ MODES = [('matched', 'as measured', 'o'), ('depth', 'depth-equalised', 's'),
 
 def counts_table(model):
     """dataset, gene_class, n_genes, mean, sd from the three places budgets live."""
-    m = pd.read_csv('tables/T0_master_results_table.csv')
+    m = pd.read_csv('tables/extra_master_results_table.csv')
     m = m[(m.study == 'classifiers') & (m.model == model) & (m.metric == 'pr_auc')
           & m.condition.str.fullmatch(r'\d+genes')]
     parts = [m[['dataset', 'gene_class', 'n_genes', 'mean', 'sd']]]
@@ -103,7 +103,7 @@ def fig_counts(args):
     fig.text(0, 1.0, f'{"Random Forest" if args.model == "RF" else args.model} · same number of genes drawn from '
              'each class · band = ±1 s.d. over gene draws · markers stop at the size of the marker set',
              fontsize=5.2, color='#666666', va='bottom')
-    return fig, f'figure15_feature_counts_all_datasets_{args.model}'
+    return fig, f'Fig4A_matched_gene_numbers_{args.model}'
 
 
 def fig_confounds(args):
@@ -135,7 +135,7 @@ def fig_confounds(args):
     fig.text(0, 1.0, f'{"Random Forest" if args.model == "RF" else args.model} · point = mean over budgets of 50, 100 '
              'and 200 genes (markers: 50) · bar = range over budgets\n'
              'above the dashed line = beats random genes of the same abundance and detection rate', fontsize=5.2, color='#666666', va='bottom', linespacing=1.6)
-    return fig, f'figure16_confounds_all_datasets_{args.model}'
+    return fig, f'Fig4B_abundance_matched_controls_{args.model}'
 
 
 def fig_selectors(args):
@@ -173,7 +173,7 @@ def fig_selectors(args):
     fig.text(0, 1.0, f'{"Random Forest" if args.model == "RF" else args.model} · genes drawn from each selector\'s list '
              'against the same number of genes drawn at random from the whole transcriptome',
              fontsize=5.2, color='#666666', va='bottom')
-    return fig, f'figure17_selectors_all_datasets_{args.model}'
+    return fig, f'Fig3F_selectors_vs_random_{args.model}'
 
 
 def fig_donors(args):
@@ -197,7 +197,7 @@ def fig_donors(args):
     fig.text(0, 1.0, f'{"Random Forest" if args.model == "RF" else args.model} · no donor in both train and test · HVGs and '
              'markers re-derived inside the training donors of each fold · band = range over folds',
              fontsize=5.2, color='#666666', va='bottom')
-    return fig, f'figure18_donor_heldout_wu_qian_{args.model}'
+    return fig, f'FigS6D-E_patient_holdout_{args.model}'
 
 
 def fig_annotation(args):
@@ -229,7 +229,7 @@ def fig_annotation(args):
     axes[0].legend(handles=h, loc='lower left', fontsize=5.6, frameon=False)
     fig.text(0, 1.12, 'Each method given only the genes named on the axis · bar = ±1 s.d. over splits or gene draws · '
              'PBMC: labels without majority voting; Wu: 20,000-cell subsample', fontsize=5.2, color='#666666', va='bottom')
-    return fig, 'figure19_annotation_methods_new_datasets'
+    return fig, 'extra_annotation_models_added_datasets'
 
 
 def foldsafe_table(stored_lists=False):
@@ -298,7 +298,7 @@ def fig_foldsafe(args):
              'above the dashed line = the full-data list scored higher (leak) · bar = ±1 s.d. over splits '
              '(20 for markers and HVGs, 5 for the three selectors)\n'
              'Qian and Wu: full-data HVGs and markers made by the same procedure as the per-fold lists', fontsize=5.2, color='#666666', va='bottom', linespacing=1.6)
-    return fig, f'figure21_foldsafe_all_selections_{args.model}'
+    return fig, f'FigS11_fold_restricted_selection_{args.model}'
 
 
 def fig_cross(args):
@@ -325,7 +325,7 @@ def fig_cross(args):
     fig.text(0, 1.0, 'No cell, patient, hospital or protocol shared between train and test · gene lists from the training '
              'cohort only\n19,954 shared genes · bar = range over seeds or gene draws · Wu: 20,000-cell subsample',
              fontsize=5.2, color='#666666', va='bottom', linespacing=1.6)
-    return fig, 'figure20_cross_cohort_annotation_wu_qian'
+    return fig, 'Fig3B-C_cross_cohort_annotation'
 
 
 if __name__ == '__main__':

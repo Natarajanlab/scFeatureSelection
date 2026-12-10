@@ -4,7 +4,7 @@ simulated datasets, and genes needed against between-class variance.
 
     python code/plot_sergio.py
 
-Output: figures/figure12_sergio
+Output: figures/Fig5D-E_sergio
 """
 import glob, os, re, sys
 import matplotlib; matplotlib.use('Agg')
@@ -97,5 +97,5 @@ fig.text(0.0, 1.02, note, fontsize=5.2, color='#666666', va='bottom', ha='left',
          linespacing=1.6, transform=fig.transFigure)
 os.makedirs('figures', exist_ok=True)
 for e in ('pdf', 'png'):
-    fig.savefig(f'figures/figure12_sergio.{e}', bbox_inches='tight')
-print('wrote figures/figure12_sergio.pdf and .png')
+    fig.savefig(f'figures/Fig5D-E_sergio.{e}', bbox_inches='tight')
+print('wrote figures/Fig5D-E_sergio.pdf and .png')

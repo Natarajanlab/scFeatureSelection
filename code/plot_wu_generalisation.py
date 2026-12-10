@@ -3,7 +3,7 @@
 
     python code/plot_wu_generalisation.py
 
-Output: figures/figure13_wu_generalisation
+Output: figures/extra_wu_patient_holdout_and_cross_cohort
 """
 import os, sys
 import matplotlib; matplotlib.use('Agg')
@@ -61,5 +61,5 @@ fig.text(0.0, 1.05, note, fontsize=5.2, color='#666666', va='bottom', ha='left',
          linespacing=1.6, transform=fig.transFigure)
 os.makedirs('figures', exist_ok=True)
 for e in ('pdf', 'png'):
-    fig.savefig(f'figures/figure13_wu_generalisation.{e}', bbox_inches='tight')
-print('wrote figures/figure13_wu_generalisation.pdf and .png')
+    fig.savefig(f'figures/extra_wu_patient_holdout_and_cross_cohort.{e}', bbox_inches='tight')
+print('wrote figures/extra_wu_patient_holdout_and_cross_cohort.pdf and .png')
